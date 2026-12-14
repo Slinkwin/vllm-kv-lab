@@ -1,0 +1,17 @@
+{
+  "description": "E12 single-GPU held-out burst prefix, before first replay",
+  "sha256": "ff0add0308835bdf963a50aeab8ac3ae0b075da232494c10031dbe992774fb5c",
+  "scheduler_sha256": "dc90b3bcdfbd3614ca9a3e3fdb622a7a2092d04ca98d557d3d0bfa805dbf7554",
+  "runner_sha256": "ce560990f9c68e09f9e62cd6fb59db552012cf9a6e418f2c7bd03b37654cc9c4",
+  "n": 55,
+  "scale": 0.005982508618496653,
+  "case": "hold",
+  "window": 8,
+  "skip": 2,
+  "ttft_s": 5.0,
+  "tpot_s": 0.05,
+  "single_token": "ttft_only",
+  "primary": "count_both_pass / measured_duration_including_drain",
+  "guards": ["p95_ttft_s", "p95_tpot_ms", "p95_tpot_short_ms", "stall_gt_300ms", "preemptions", "max_ttft_s"],
+  "order": [["native", "cache", "fit"], ["cache", "fit", "native"], ["fit", "native", "cache"]]
+}

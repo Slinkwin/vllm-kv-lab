@@ -1,0 +1,114 @@
+[
+  {
+    "case": "warmup",
+    "prompt_tokens": 2080,
+    "prefix_hits": 0.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 0,
+    "hot_hashes_observed_live": 0
+  },
+  {
+    "case": "hot_seed",
+    "prompt_tokens": 2080,
+    "prefix_hits": 0.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 0,
+    "hot_hashes_observed_live": 128
+  },
+  {
+    "case": "hot_before_pressure",
+    "prompt_tokens": 2080,
+    "prefix_hits": 2048.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 0,
+    "hot_hashes_observed_live": 128
+  },
+  {
+    "case": "low_cold_01",
+    "prompt_tokens": 4096,
+    "prefix_hits": 0.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 0,
+    "hot_hashes_observed_live": 128
+  },
+  {
+    "case": "low_cold_02",
+    "prompt_tokens": 4096,
+    "prefix_hits": 0.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 0,
+    "hot_hashes_observed_live": 128
+  },
+  {
+    "case": "hot_after_low",
+    "prompt_tokens": 2080,
+    "prefix_hits": 2048.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 0,
+    "hot_hashes_observed_live": 128
+  },
+  {
+    "case": "high_cold_01",
+    "prompt_tokens": 4096,
+    "prefix_hits": 0.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 0,
+    "hot_hashes_observed_live": 128
+  },
+  {
+    "case": "high_cold_02",
+    "prompt_tokens": 4096,
+    "prefix_hits": 0.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 0,
+    "hot_hashes_observed_live": 128
+  },
+  {
+    "case": "high_cold_03",
+    "prompt_tokens": 4096,
+    "prefix_hits": 0.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 0,
+    "hot_hashes_observed_live": 128
+  },
+  {
+    "case": "high_cold_04",
+    "prompt_tokens": 4096,
+    "prefix_hits": 0.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 0,
+    "hot_hashes_observed_live": 128
+  },
+  {
+    "case": "high_cold_05",
+    "prompt_tokens": 4096,
+    "prefix_hits": 0.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 45,
+    "hot_hashes_observed_live": 83
+  },
+  {
+    "case": "high_cold_06",
+    "prompt_tokens": 4096,
+    "prefix_hits": 0.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 83,
+    "hot_hashes_observed_live": 0
+  },
+  {
+    "case": "hot_after_high",
+    "prompt_tokens": 2080,
+    "prefix_hits": 0.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 0,
+    "hot_hashes_observed_live": 128
+  },
+  {
+    "case": "hot_recovered",
+    "prompt_tokens": 2080,
+    "prefix_hits": 2048.0,
+    "preemptions": 0.0,
+    "hot_removed_distinct": 0,
+    "hot_hashes_observed_live": 128
+  }
+]

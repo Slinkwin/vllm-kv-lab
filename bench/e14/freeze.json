@@ -1,0 +1,14 @@
+{
+  "scheduler_sha256": "7159eb93f0c32e08593ff29d11832ab6da3c28d3da38920aa28a4ecce0a3f4ee",
+  "source_sha256": "ff0add0308835bdf963a50aeab8ac3ae0b075da232494c10031dbe992774fb5c",
+  "pct": 50,
+  "age_pools": 3,
+  "ttft_s": 5,
+  "tpot_s": 0.05,
+  "primary_mixed": "per-run median TTFT of the 16 post-scan hot requests, plus all-run local compute and cache hit count",
+  "primary_agent": "SLO goodput, measured duration including drain, one-token TPOT exempt",
+  "controls": ["cold scan median TTFT", "all-request p95 TTFT", "p95 TPOT", "preemptions", "no failed requests"],
+  "mixed": {"n": 56, "chunk": 16, "scale": 2.015424048402032, "sha256": "c40eb46f5999032215ac138302c3f8a639262adfbd9ba1782ce1c4c5d11d01de"},
+  "agent": {"n": 35, "chunk": 512, "scale": 0.005982508618496653, "sha256": "00994ffb2ad5ca5ef1c9528a64677f37d6a061ec791adcaf896ab748496406d7"},
+  "order": [["mixed","lru"],["mixed","hot"],["agent","hot"],["agent","lru"],["mixed","hot"],["mixed","lru"],["agent","lru"],["agent","hot"],["mixed","lru"],["mixed","hot"],["agent","hot"],["agent","lru"]]
+}

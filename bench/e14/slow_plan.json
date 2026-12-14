@@ -1,0 +1,11 @@
+{
+  "trigger": "First 2 RPS pair showed 452 protected blocks borrowed under allocation pressure",
+  "case": "slow",
+  "input": "same first 56 mixed records, same prefix and output lengths, timestamp scale doubled",
+  "scale": 4.030848096804064,
+  "order": ["hot", "lru", "lru", "hot", "hot", "lru"],
+  "primary": "median client TTFT over 16 post-scan hot requests per run",
+  "guards": "same as freeze.json",
+  "original_plan": "cfc65964fbc82156e80e40e517349c4aefbb179c98d12a983b2ad7a5356b798d",
+  "runner_sha256": "f5c0d400b348302930d167c122b80b19df122aa5600a1402c4d609982f94c854"
+}

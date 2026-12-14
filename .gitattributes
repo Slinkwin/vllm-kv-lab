@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Preserve exact bytes of the pinned runner (one trailing CRLF).
+bench/e12/run.py -text

@@ -1,0 +1,17 @@
+/.conda/
+/.venv/
+.env*
+/models/
+/results/
+/traces/
+*.log
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ncu-rep
+*.nsys-rep
+*.pem
+*.key
+__pycache__/
+*.py[cod]

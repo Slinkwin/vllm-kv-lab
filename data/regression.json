@@ -1,0 +1,122 @@
+{
+  "e12": {
+    "requests": 4,
+    "output_tokens": 368,
+    "case_file_sha256": [
+      "bedbf9b0f7e16595864982c39c246a447b0f875262522233330c8b94ba8fccc5",
+      "bedbf9b0f7e16595864982c39c246a447b0f875262522233330c8b94ba8fccc5"
+    ]
+  },
+  "e14": {
+    "requests": 14,
+    "output_tokens": 224,
+    "case_file_sha256": [
+      "d3a36a530f041cc149f8c6798bc12bc86c46c9e418d301830b5795a3c798d04f",
+      "d3a36a530f041cc149f8c6798bc12bc86c46c9e418d301830b5795a3c798d04f"
+    ]
+  },
+  "allocator": [
+    {
+      "block_size": 8,
+      "caching": false,
+      "watermark": 0,
+      "naive_false_fit": 0,
+      "allowed": 160,
+      "denied": 140
+    },
+    {
+      "block_size": 8,
+      "caching": false,
+      "watermark": 0.1,
+      "naive_false_fit": 0,
+      "allowed": 164,
+      "denied": 136
+    },
+    {
+      "block_size": 8,
+      "caching": true,
+      "watermark": 0,
+      "naive_false_fit": 3,
+      "allowed": 167,
+      "hits": 230,
+      "denied": 133
+    },
+    {
+      "block_size": 8,
+      "caching": true,
+      "watermark": 0.1,
+      "naive_false_fit": 2,
+      "allowed": 154,
+      "hits": 229,
+      "denied": 146
+    },
+    {
+      "block_size": 16,
+      "caching": false,
+      "watermark": 0,
+      "naive_false_fit": 0,
+      "allowed": 165,
+      "denied": 135
+    },
+    {
+      "block_size": 16,
+      "caching": false,
+      "watermark": 0.1,
+      "naive_false_fit": 0,
+      "allowed": 161,
+      "denied": 139
+    },
+    {
+      "block_size": 16,
+      "caching": true,
+      "watermark": 0,
+      "naive_false_fit": 1,
+      "allowed": 167,
+      "hits": 230,
+      "denied": 133
+    },
+    {
+      "block_size": 16,
+      "caching": true,
+      "watermark": 0.1,
+      "naive_false_fit": 8,
+      "allowed": 166,
+      "hits": 229,
+      "denied": 134
+    },
+    {
+      "block_size": 32,
+      "caching": false,
+      "watermark": 0,
+      "naive_false_fit": 0,
+      "allowed": 165,
+      "denied": 135
+    },
+    {
+      "block_size": 32,
+      "caching": false,
+      "watermark": 0.1,
+      "naive_false_fit": 0,
+      "allowed": 159,
+      "denied": 141
+    },
+    {
+      "block_size": 32,
+      "caching": true,
+      "watermark": 0,
+      "naive_false_fit": 1,
+      "allowed": 165,
+      "hits": 229,
+      "denied": 135
+    },
+    {
+      "block_size": 32,
+      "caching": true,
+      "watermark": 0.1,
+      "naive_false_fit": 2,
+      "allowed": 161,
+      "hits": 227,
+      "denied": 139
+    }
+  ]
+}
