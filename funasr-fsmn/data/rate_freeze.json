@@ -1,0 +1,15 @@
+{
+  "config": "graph64kv4",
+  "a1_closed_capacity_req_s": 109.2858981696058,
+  "near_rate": 98,
+  "over_rate": 126,
+  "near_factor": 0.9,
+  "over_factor": 1.15,
+  "seeds": [
+    20261221,
+    20261222,
+    20261223
+  ],
+  "slo_ms": 1200,
+  "burst_size": 8
+}

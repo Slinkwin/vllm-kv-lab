@@ -1,0 +1,282 @@
+{
+  "continuous": {
+    "native": {
+      "rtfx": 306.94428926118724,
+      "times": [
+        8.847546681761742,
+        8.85868676379323,
+        8.885499686934054
+      ],
+      "rtfx_pairs": [
+        307.33076753414343,
+        306.94428926118724,
+        306.01805281681743
+      ],
+      "match_first_native": [
+        {
+          "same_tokens": 352,
+          "same_text": 352
+        },
+        {
+          "same_tokens": 352,
+          "same_text": 352
+        },
+        {
+          "same_tokens": 352,
+          "same_text": 352
+        }
+      ]
+    },
+    "triton": {
+      "rtfx": 318.54995877348995,
+      "times": [
+        8.751704932190478,
+        8.495146331377327,
+        8.53593992907554
+      ],
+      "rtfx_pairs": [
+        310.6964109928494,
+        320.079632113782,
+        318.54995877348995
+      ],
+      "match_first_native": [
+        {
+          "same_tokens": 352,
+          "same_text": 352
+        },
+        {
+          "same_tokens": 352,
+          "same_text": 352
+        },
+        {
+          "same_tokens": 352,
+          "same_text": 352
+        }
+      ]
+    },
+    "bucket": {
+      "rtfx": 303.52081772190735,
+      "times": [
+        8.98253187071532,
+        8.958605649881065,
+        8.928368202410638
+      ],
+      "rtfx_pairs": [
+        302.71234788098377,
+        303.52081772190735,
+        304.5487429344416
+      ],
+      "match_first_native": [
+        {
+          "same_tokens": 352,
+          "same_text": 352
+        },
+        {
+          "same_tokens": 352,
+          "same_text": 352
+        },
+        {
+          "same_tokens": 352,
+          "same_text": 352
+        }
+      ]
+    },
+    "padded": {
+      "rtfx": 304.5275093410765,
+      "times": [
+        8.92229618318379,
+        8.938623332418501,
+        8.92899074498564
+      ],
+      "rtfx_pairs": [
+        304.7560018938669,
+        304.19933935892715,
+        304.5275093410765
+      ],
+      "match_first_native": [
+        {
+          "same_tokens": 352,
+          "same_text": 352
+        },
+        {
+          "same_tokens": 352,
+          "same_text": 352
+        },
+        {
+          "same_tokens": 352,
+          "same_text": 352
+        }
+      ]
+    }
+  },
+  "fixed": {
+    "native": {
+      "summary": {
+        "wer": {
+          "errors": 74,
+          "reference_units": 4397,
+          "rate": 0.01682965658403457
+        },
+        "cer": {
+          "errors": 81,
+          "reference_units": 2729,
+          "rate": 0.029681201905459875
+        }
+      },
+      "match": {
+        "same_tokens": 352,
+        "same_text": 352
+      },
+      "rtfx": 236.6763273732888,
+      "seconds": 11.488784462213516
+    },
+    "triton": {
+      "summary": {
+        "wer": {
+          "errors": 74,
+          "reference_units": 4397,
+          "rate": 0.01682965658403457
+        },
+        "cer": {
+          "errors": 81,
+          "reference_units": 2729,
+          "rate": 0.029681201905459875
+        }
+      },
+      "match": {
+        "same_tokens": 352,
+        "same_text": 352
+      },
+      "rtfx": 250.86781379236646,
+      "seconds": 10.838868770748377
+    },
+    "bucket": {
+      "summary": {
+        "wer": {
+          "errors": 74,
+          "reference_units": 4397,
+          "rate": 0.01682965658403457
+        },
+        "cer": {
+          "errors": 81,
+          "reference_units": 2729,
+          "rate": 0.029681201905459875
+        }
+      },
+      "match": {
+        "same_tokens": 352,
+        "same_text": 352
+      },
+      "rtfx": 244.14646113643238,
+      "seconds": 11.1372628537938
+    },
+    "padded": {
+      "summary": {
+        "wer": {
+          "errors": 74,
+          "reference_units": 4397,
+          "rate": 0.01682965658403457
+        },
+        "cer": {
+          "errors": 81,
+          "reference_units": 2729,
+          "rate": 0.029681201905459875
+        }
+      },
+      "match": {
+        "same_tokens": 352,
+        "same_text": 352
+      },
+      "rtfx": 248.76081746487577,
+      "seconds": 10.930673649534583
+    }
+  },
+  "continuous_batch_histograms": {
+    "native": {
+      "16": 1,
+      "1": 178,
+      "2": 47,
+      "3": 15,
+      "6": 1,
+      "5": 1,
+      "4": 2
+    },
+    "triton": {
+      "16": 1,
+      "1": 178,
+      "2": 47,
+      "3": 15,
+      "6": 1,
+      "5": 1,
+      "4": 2
+    }
+  },
+  "real_encoder": {
+    "1": {
+      "native": {
+        "median_ms": 14.103216171264648,
+        "max_temp_bytes": 7378944,
+        "exact_batches": 22
+      },
+      "triton": {
+        "median_ms": 13.810735702514648,
+        "max_temp_bytes": 7379456,
+        "exact_batches": 22
+      },
+      "bucket": {
+        "median_ms": 14.476392269134521,
+        "max_temp_bytes": 7378944,
+        "exact_batches": 22
+      },
+      "padded": {
+        "median_ms": 14.43830394744873,
+        "max_temp_bytes": 7378944,
+        "exact_batches": 22
+      }
+    },
+    "2": {
+      "native": {
+        "median_ms": 16.55297613143921,
+        "max_temp_bytes": 8648704,
+        "exact_batches": 22
+      },
+      "triton": {
+        "median_ms": 13.83135175704956,
+        "max_temp_bytes": 8649216,
+        "exact_batches": 22
+      },
+      "bucket": {
+        "median_ms": 16.708775520324707,
+        "max_temp_bytes": 8648704,
+        "exact_batches": 22
+      },
+      "padded": {
+        "median_ms": 17.67300796508789,
+        "max_temp_bytes": 9334784,
+        "exact_batches": 22
+      }
+    },
+    "16": {
+      "native": {
+        "median_ms": 43.79723930358887,
+        "max_temp_bytes": 49497088,
+        "exact_batches": 22
+      },
+      "triton": {
+        "median_ms": 13.770256042480469,
+        "max_temp_bytes": 49498624,
+        "exact_batches": 22
+      },
+      "bucket": {
+        "median_ms": 28.045191764831543,
+        "max_temp_bytes": 49576960,
+        "exact_batches": 22
+      },
+      "padded": {
+        "median_ms": 22.278592109680176,
+        "max_temp_bytes": 65148416,
+        "exact_batches": 22
+      }
+    }
+  }
+}

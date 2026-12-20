@@ -1,0 +1,17 @@
+/audio/
+/cache/
+/datasets/
+/deps/
+/models/
+/overlays/
+/results/
+/src/
+/.venv/
+/.conda/
+__pycache__/
+*.py[cod]
+*.log
+*.wav
+*.mp3
+*.parquet
+*.safetensors

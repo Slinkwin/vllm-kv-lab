@@ -1,0 +1,16 @@
+{
+  "native": {
+    "gpu_kernel_count": 6386,
+    "gpu_kernel_total_ms": 20.92042,
+    "gpu_kernel_span_ms": 85.82816796875,
+    "triton_fsmn_count": 0,
+    "triton_fsmn_total_us": 0
+  },
+  "triton": {
+    "gpu_kernel_count": 856,
+    "gpu_kernel_total_ms": 10.745851,
+    "gpu_kernel_span_ms": 22.2113779296875,
+    "triton_fsmn_count": 70,
+    "triton_fsmn_total_us": 251.988
+  }
+}

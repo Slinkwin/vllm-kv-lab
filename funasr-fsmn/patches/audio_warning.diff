@@ -1,0 +1,13 @@
+--- overlays/packed/vllm/multimodal/media/audio.py	2026-12-01 23:44:28.087667667 +0800
++++ overlays/packed_v2/vllm/multimodal/media/audio.py	2026-12-20 15:33:30.353797555 +0800
+@@ -477,8 +477,8 @@
+         )
+     except ImportError as exc:
+         # Decode errors don't defer: FFmpeg-based PyAV would fail the same way.
+-        logger.warning(
+-            "torchcodec unavailable (%r); falling back to soundfile/PyAV.", exc
++        logger.warning_once(
++            "torchcodec unavailable (%s); falling back to soundfile/PyAV.", repr(exc)
+         )
+ 
+     if isinstance(path, BytesIO):
