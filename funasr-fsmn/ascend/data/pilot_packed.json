@@ -1,0 +1,599 @@
+{
+  "native": {
+    "summary": {
+      "wer": {
+        "errors": 10,
+        "reference_units": 496,
+        "rate": 0.020161290322580645
+      },
+      "cer": {
+        "errors": 18,
+        "reference_units": 259,
+        "rate": 0.0694980694980695
+      }
+    },
+    "seconds": 10.894066106062382,
+    "rtfx": 27.379021946086585,
+    "match": {
+      "same_tokens": 32,
+      "same_text": 32
+    },
+    "fsmn_exec_counts": {
+      "triton": 0,
+      "batched_conv": 0,
+      "native": 140,
+      "fallback": 0
+    },
+    "request_count": 32,
+    "ordered_input_sha256": "acb52f5f22d4d20c1e818b65928d69237c44262f996d55e2caa67e1764a3534e",
+    "ordered_token_sha256": "a4ab95c1d1a2c86342058580463f75a1bba79c3db35492931636bcd246d91c56",
+    "ordered_text_sha256": "41c0ef6d79b660edc55dfd2f7e6fd361591d80a80d35583bf5351b60ce8297b0",
+    "runtime": {
+      "has_fsmn_mode": true,
+      "mode": "native",
+      "device": "npu:0",
+      "attention_class": "vllm_ascend.ops.mm_encoder_attention.AscendMMEncoderAttention",
+      "attention_backend": "AttentionBackendEnum.TORCH_SDPA"
+    },
+    "accuracy_counts": [
+      [
+        "zh",
+        1,
+        22
+      ],
+      [
+        "zh",
+        5,
+        19
+      ],
+      [
+        "en",
+        1,
+        46
+      ],
+      [
+        "zh",
+        0,
+        9
+      ],
+      [
+        "en",
+        0,
+        10
+      ],
+      [
+        "zh",
+        9,
+        25
+      ],
+      [
+        "zh",
+        0,
+        9
+      ],
+      [
+        "en",
+        1,
+        60
+      ],
+      [
+        "en",
+        0,
+        28
+      ],
+      [
+        "zh",
+        0,
+        18
+      ],
+      [
+        "zh",
+        0,
+        20
+      ],
+      [
+        "zh",
+        0,
+        19
+      ],
+      [
+        "en",
+        0,
+        33
+      ],
+      [
+        "en",
+        0,
+        26
+      ],
+      [
+        "zh",
+        1,
+        19
+      ],
+      [
+        "en",
+        3,
+        50
+      ],
+      [
+        "en",
+        1,
+        4
+      ],
+      [
+        "en",
+        0,
+        41
+      ],
+      [
+        "en",
+        0,
+        19
+      ],
+      [
+        "zh",
+        0,
+        9
+      ],
+      [
+        "en",
+        1,
+        7
+      ],
+      [
+        "en",
+        0,
+        9
+      ],
+      [
+        "en",
+        0,
+        46
+      ],
+      [
+        "zh",
+        0,
+        19
+      ],
+      [
+        "zh",
+        1,
+        7
+      ],
+      [
+        "zh",
+        1,
+        14
+      ],
+      [
+        "en",
+        3,
+        15
+      ],
+      [
+        "zh",
+        0,
+        7
+      ],
+      [
+        "en",
+        0,
+        43
+      ],
+      [
+        "zh",
+        0,
+        23
+      ],
+      [
+        "en",
+        0,
+        59
+      ],
+      [
+        "zh",
+        0,
+        20
+      ]
+    ]
+  },
+  "bucket": {
+    "summary": {
+      "wer": {
+        "errors": 10,
+        "reference_units": 496,
+        "rate": 0.020161290322580645
+      },
+      "cer": {
+        "errors": 18,
+        "reference_units": 259,
+        "rate": 0.0694980694980695
+      }
+    },
+    "seconds": 10.669127701083198,
+    "rtfx": 27.95625690839916,
+    "match": {
+      "same_tokens": 32,
+      "same_text": 32
+    },
+    "fsmn_exec_counts": {
+      "triton": 0,
+      "batched_conv": 140,
+      "native": 0,
+      "fallback": 0
+    },
+    "request_count": 32,
+    "ordered_input_sha256": "acb52f5f22d4d20c1e818b65928d69237c44262f996d55e2caa67e1764a3534e",
+    "ordered_token_sha256": "a4ab95c1d1a2c86342058580463f75a1bba79c3db35492931636bcd246d91c56",
+    "ordered_text_sha256": "41c0ef6d79b660edc55dfd2f7e6fd361591d80a80d35583bf5351b60ce8297b0",
+    "runtime": {
+      "has_fsmn_mode": true,
+      "mode": "bucket",
+      "device": "npu:0",
+      "attention_class": "vllm_ascend.ops.mm_encoder_attention.AscendMMEncoderAttention",
+      "attention_backend": "AttentionBackendEnum.TORCH_SDPA"
+    },
+    "accuracy_counts": [
+      [
+        "zh",
+        1,
+        22
+      ],
+      [
+        "zh",
+        5,
+        19
+      ],
+      [
+        "en",
+        1,
+        46
+      ],
+      [
+        "zh",
+        0,
+        9
+      ],
+      [
+        "en",
+        0,
+        10
+      ],
+      [
+        "zh",
+        9,
+        25
+      ],
+      [
+        "zh",
+        0,
+        9
+      ],
+      [
+        "en",
+        1,
+        60
+      ],
+      [
+        "en",
+        0,
+        28
+      ],
+      [
+        "zh",
+        0,
+        18
+      ],
+      [
+        "zh",
+        0,
+        20
+      ],
+      [
+        "zh",
+        0,
+        19
+      ],
+      [
+        "en",
+        0,
+        33
+      ],
+      [
+        "en",
+        0,
+        26
+      ],
+      [
+        "zh",
+        1,
+        19
+      ],
+      [
+        "en",
+        3,
+        50
+      ],
+      [
+        "en",
+        1,
+        4
+      ],
+      [
+        "en",
+        0,
+        41
+      ],
+      [
+        "en",
+        0,
+        19
+      ],
+      [
+        "zh",
+        0,
+        9
+      ],
+      [
+        "en",
+        1,
+        7
+      ],
+      [
+        "en",
+        0,
+        9
+      ],
+      [
+        "en",
+        0,
+        46
+      ],
+      [
+        "zh",
+        0,
+        19
+      ],
+      [
+        "zh",
+        1,
+        7
+      ],
+      [
+        "zh",
+        1,
+        14
+      ],
+      [
+        "en",
+        3,
+        15
+      ],
+      [
+        "zh",
+        0,
+        7
+      ],
+      [
+        "en",
+        0,
+        43
+      ],
+      [
+        "zh",
+        0,
+        23
+      ],
+      [
+        "en",
+        0,
+        59
+      ],
+      [
+        "zh",
+        0,
+        20
+      ]
+    ]
+  },
+  "padded": {
+    "summary": {
+      "wer": {
+        "errors": 10,
+        "reference_units": 496,
+        "rate": 0.020161290322580645
+      },
+      "cer": {
+        "errors": 18,
+        "reference_units": 259,
+        "rate": 0.0694980694980695
+      }
+    },
+    "seconds": 10.544639092171565,
+    "rtfx": 28.286304765180393,
+    "match": {
+      "same_tokens": 32,
+      "same_text": 32
+    },
+    "fsmn_exec_counts": {
+      "triton": 0,
+      "batched_conv": 140,
+      "native": 0,
+      "fallback": 0
+    },
+    "request_count": 32,
+    "ordered_input_sha256": "acb52f5f22d4d20c1e818b65928d69237c44262f996d55e2caa67e1764a3534e",
+    "ordered_token_sha256": "a4ab95c1d1a2c86342058580463f75a1bba79c3db35492931636bcd246d91c56",
+    "ordered_text_sha256": "41c0ef6d79b660edc55dfd2f7e6fd361591d80a80d35583bf5351b60ce8297b0",
+    "runtime": {
+      "has_fsmn_mode": true,
+      "mode": "padded",
+      "device": "npu:0",
+      "attention_class": "vllm_ascend.ops.mm_encoder_attention.AscendMMEncoderAttention",
+      "attention_backend": "AttentionBackendEnum.TORCH_SDPA"
+    },
+    "accuracy_counts": [
+      [
+        "zh",
+        1,
+        22
+      ],
+      [
+        "zh",
+        5,
+        19
+      ],
+      [
+        "en",
+        1,
+        46
+      ],
+      [
+        "zh",
+        0,
+        9
+      ],
+      [
+        "en",
+        0,
+        10
+      ],
+      [
+        "zh",
+        9,
+        25
+      ],
+      [
+        "zh",
+        0,
+        9
+      ],
+      [
+        "en",
+        1,
+        60
+      ],
+      [
+        "en",
+        0,
+        28
+      ],
+      [
+        "zh",
+        0,
+        18
+      ],
+      [
+        "zh",
+        0,
+        20
+      ],
+      [
+        "zh",
+        0,
+        19
+      ],
+      [
+        "en",
+        0,
+        33
+      ],
+      [
+        "en",
+        0,
+        26
+      ],
+      [
+        "zh",
+        1,
+        19
+      ],
+      [
+        "en",
+        3,
+        50
+      ],
+      [
+        "en",
+        1,
+        4
+      ],
+      [
+        "en",
+        0,
+        41
+      ],
+      [
+        "en",
+        0,
+        19
+      ],
+      [
+        "zh",
+        0,
+        9
+      ],
+      [
+        "en",
+        1,
+        7
+      ],
+      [
+        "en",
+        0,
+        9
+      ],
+      [
+        "en",
+        0,
+        46
+      ],
+      [
+        "zh",
+        0,
+        19
+      ],
+      [
+        "zh",
+        1,
+        7
+      ],
+      [
+        "zh",
+        1,
+        14
+      ],
+      [
+        "en",
+        3,
+        15
+      ],
+      [
+        "zh",
+        0,
+        7
+      ],
+      [
+        "en",
+        0,
+        43
+      ],
+      [
+        "zh",
+        0,
+        23
+      ],
+      [
+        "en",
+        0,
+        59
+      ],
+      [
+        "zh",
+        0,
+        20
+      ]
+    ]
+  }
+}

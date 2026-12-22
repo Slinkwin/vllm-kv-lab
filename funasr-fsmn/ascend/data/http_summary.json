@@ -1,0 +1,88 @@
+{
+  "eager16": {
+    "closed16": {
+      "pairs": [
+        {
+          "pair": 1,
+          "native": {
+            "success": 352,
+            "rtfx": 38.89468680565002,
+            "req_s": 5.0350529130660036,
+            "p95_ms": 7692.8993588197045,
+            "p99_ms": 9161.05494350661,
+            "slo_goodput": null,
+            "slo_requests": null,
+            "wer": 0.01682965658403457,
+            "cer": 0.028948332722609015,
+            "request_queue_time_seconds_mean_ms": 0.01654387927952815,
+            "request_prefill_time_seconds_mean_ms": 337.5535476430245,
+            "request_decode_time_seconds_mean_ms": 2565.005983739287,
+            "e2e_request_latency_seconds_mean_ms": 3029.238952154463,
+            "preemptions": 0.0,
+            "kv_tokens": 9344,
+            "torchcodec_warnings": 0
+          },
+          "hybrid": {
+            "success": 352,
+            "rtfx": 38.312643741127225,
+            "req_s": 4.95970540757768,
+            "p95_ms": 7945.168423210271,
+            "p99_ms": 9504.900339448363,
+            "slo_goodput": null,
+            "slo_requests": null,
+            "wer": 0.017057084375710713,
+            "cer": 0.028948332722609015,
+            "request_queue_time_seconds_mean_ms": 0.016893440756989134,
+            "request_prefill_time_seconds_mean_ms": 332.9718516483395,
+            "request_decode_time_seconds_mean_ms": 2657.1714050984488,
+            "e2e_request_latency_seconds_mean_ms": 3119.129798629067,
+            "preemptions": 0.0,
+            "kv_tokens": 9344,
+            "torchcodec_warnings": 0
+          },
+          "same_text": 346
+        }
+      ],
+      "medians": {
+        "native": {
+          "success": 352,
+          "rtfx": 38.89468680565002,
+          "req_s": 5.0350529130660036,
+          "p95_ms": 7692.8993588197045,
+          "p99_ms": 9161.05494350661,
+          "wer": 0.01682965658403457,
+          "cer": 0.028948332722609015,
+          "request_queue_time_seconds_mean_ms": 0.01654387927952815,
+          "request_prefill_time_seconds_mean_ms": 337.5535476430245,
+          "request_decode_time_seconds_mean_ms": 2565.005983739287,
+          "e2e_request_latency_seconds_mean_ms": 3029.238952154463,
+          "preemptions": 0.0,
+          "kv_tokens": 9344,
+          "torchcodec_warnings": 0
+        },
+        "hybrid": {
+          "success": 352,
+          "rtfx": 38.312643741127225,
+          "req_s": 4.95970540757768,
+          "p95_ms": 7945.168423210271,
+          "p99_ms": 9504.900339448363,
+          "wer": 0.017057084375710713,
+          "cer": 0.028948332722609015,
+          "request_queue_time_seconds_mean_ms": 0.016893440756989134,
+          "request_prefill_time_seconds_mean_ms": 332.9718516483395,
+          "request_decode_time_seconds_mean_ms": 2657.1714050984488,
+          "e2e_request_latency_seconds_mean_ms": 3119.129798629067,
+          "preemptions": 0.0,
+          "kv_tokens": 9344,
+          "torchcodec_warnings": 0
+        }
+      },
+      "changes_percent": {
+        "rtfx": -1.4964590598997796,
+        "req_s": -1.4964590598997796,
+        "p95_ms": 3.2792456085019017,
+        "p99_ms": 3.7533384316777996
+      }
+    }
+  }
+}

@@ -1,4 +1,13 @@
-# FunASR Packed Varlen FSMN Triton 优化
+# FunASR-Nano 跨平台推理优化
+
+| 平台 | B16 Encoder 实测 | 相比 Packed A1 降时 | 代码与报告 |
+|---|---:|---:|---|
+| RTX 4090 | 43.80 → 13.77 ms | 68.56% | 本文（CUDA） |
+| Ascend 910B4 | 406.65 → 123.87 ms | 69.54% | [昇腾适配与复跑](ascend/README.md)、[完整 NPU 报告](ascend/REPORT.md) |
+
+两平台分别通过 352 条真实双语音频离线 Token 与各自 Packed 基线一致的回归。昇腾是在 CANN 9.1 上的独立回迁、FIA TND 和 Triton Ascend 集成，连续整模与在线收益有限，详细实测与负结果见 NPU 报告。
+
+## RTX 4090 · Packed Varlen FSMN Triton 优化
 
 在 RTX 4090、vLLM 0.34.0、BF16 下，以社区 [Packed Varlen PR #71299](https://github.com/vllm-project/vllm/pull/71299) 为增量优化基线。该社区改造消除了 Encoder 的 padding Attention，但 FSMN 仍对每条音频依次执行卷积。个人实现使用共享有效帧 Tile、分段 Mask 与 Triton 融合 Depthwise Conv1d 和 Residual。
 
@@ -35,7 +44,7 @@ Poisson 126 req/s 由 Graph64、4 GiB KV 下 A1 闭环容量 109.29 req/s 冻结
 
 - 全 Eager C16 的 RTFx 增量约 3%。LLM Decoder Graph16 令原生服务更快，这部分引擎配置收益与个人算子增量分开归因。所有 Encoder 图捕获/编译均关闭。
 - Decode-only Graph64、4 GiB KV 的 C64 满载闭环曾出现 A2 RTFx 下降 3.29%、P95 上升。独立迭代日志观察到 mixed prefill/decode 生成比例增加，且无 KV 抢占。开启仅 LLM 的 FULL_AND_PIECEWISE 后，C64 短窗吞吐恢复正增益。每轮只有 352 条音频（约 3 秒），尾部延迟受调度节奏影响，有额外现场复测反馈指出波动。短窗原始对照保留作为系统权衡案例，不外推为稳定 C64 尾延迟优势。[调度诊断计数](data/diagnostics.json)、[Hybrid 补测](data/hybrid.json)。
-- 社区 Packed 本身的 padding 消除收益归社区。本文的个人数据仅比较社区 Packed 与个人 FSMN 改动。未实现动态 Encoder CUDA Graph 或 NPU 适配。
+- 社区 Packed 本身的 padding 消除收益归社区。此处的 CUDA 数据仅比较社区 Packed 与个人 FSMN 改动。动态 Encoder CUDA Graph 尚未实现。NPU 适配独立记录于 [Ascend 实测报告](ascend/REPORT.md)。
 
 ## 复核与复现
 

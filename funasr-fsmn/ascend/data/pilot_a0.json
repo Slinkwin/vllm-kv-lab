@@ -1,0 +1,201 @@
+{
+  "native": {
+    "summary": {
+      "wer": {
+        "errors": 10,
+        "reference_units": 496,
+        "rate": 0.020161290322580645
+      },
+      "cer": {
+        "errors": 20,
+        "reference_units": 259,
+        "rate": 0.07722007722007722
+      }
+    },
+    "seconds": 57.84276286093518,
+    "rtfx": 5.156546130361963,
+    "match": {
+      "same_tokens": 32,
+      "same_text": 32
+    },
+    "fsmn_exec_counts": {
+      "triton": 0,
+      "batched_conv": 0,
+      "native": 0,
+      "fallback": 0
+    },
+    "request_count": 32,
+    "ordered_input_sha256": "acb52f5f22d4d20c1e818b65928d69237c44262f996d55e2caa67e1764a3534e",
+    "ordered_token_sha256": "6161dea49a22d6319b42a77eba9ef61932115fd5e26036b2946ff34b8d28f555",
+    "ordered_text_sha256": "2dabedef2e48c21840ba331ca86e5cfed031ab85d4a315f6d74d5c30c2694bba",
+    "runtime": {
+      "has_fsmn_mode": false,
+      "mode": "native",
+      "device": "npu:0",
+      "attention_class": "builtins.NoneType",
+      "attention_backend": "None"
+    },
+    "accuracy_counts": [
+      [
+        "zh",
+        1,
+        22
+      ],
+      [
+        "zh",
+        5,
+        19
+      ],
+      [
+        "en",
+        1,
+        46
+      ],
+      [
+        "zh",
+        0,
+        9
+      ],
+      [
+        "en",
+        0,
+        10
+      ],
+      [
+        "zh",
+        11,
+        25
+      ],
+      [
+        "zh",
+        0,
+        9
+      ],
+      [
+        "en",
+        1,
+        60
+      ],
+      [
+        "en",
+        0,
+        28
+      ],
+      [
+        "zh",
+        0,
+        18
+      ],
+      [
+        "zh",
+        0,
+        20
+      ],
+      [
+        "zh",
+        0,
+        19
+      ],
+      [
+        "en",
+        0,
+        33
+      ],
+      [
+        "en",
+        0,
+        26
+      ],
+      [
+        "zh",
+        1,
+        19
+      ],
+      [
+        "en",
+        3,
+        50
+      ],
+      [
+        "en",
+        1,
+        4
+      ],
+      [
+        "en",
+        0,
+        41
+      ],
+      [
+        "en",
+        0,
+        19
+      ],
+      [
+        "zh",
+        0,
+        9
+      ],
+      [
+        "en",
+        1,
+        7
+      ],
+      [
+        "en",
+        0,
+        9
+      ],
+      [
+        "en",
+        0,
+        46
+      ],
+      [
+        "zh",
+        0,
+        19
+      ],
+      [
+        "zh",
+        1,
+        7
+      ],
+      [
+        "zh",
+        1,
+        14
+      ],
+      [
+        "en",
+        3,
+        15
+      ],
+      [
+        "zh",
+        0,
+        7
+      ],
+      [
+        "en",
+        0,
+        43
+      ],
+      [
+        "zh",
+        0,
+        23
+      ],
+      [
+        "en",
+        0,
+        59
+      ],
+      [
+        "zh",
+        0,
+        20
+      ]
+    ]
+  }
+}

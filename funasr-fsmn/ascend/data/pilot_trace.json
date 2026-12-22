@@ -1,0 +1,904 @@
+{
+  "bucket": {
+    "steps": [
+      "2",
+      "3",
+      "4"
+    ],
+    "tasks_per_step": {
+      "2": 6600,
+      "3": 6600,
+      "4": 6600
+    },
+    "device_task_sum_ms_per_step": {
+      "2": 113.35116,
+      "3": 113.36764000000001,
+      "4": 113.34144000000002
+    },
+    "types": {
+      "Add": {
+        "median_count": 490,
+        "median_device_ms": 4.547779999999995
+      },
+      "Cast": {
+        "median_count": 566,
+        "median_device_ms": 0.8220400000000012
+      },
+      "ConcatD": {
+        "median_count": 1,
+        "median_device_ms": 0.012539999999999999
+      },
+      "Conv2D": {
+        "median_count": 280,
+        "median_device_ms": 4.00148
+      },
+      "Cos": {
+        "median_count": 1,
+        "median_device_ms": 0.02422
+      },
+      "Exp": {
+        "median_count": 1,
+        "median_device_ms": 0.0016799999999999999
+      },
+      "Fill": {
+        "median_count": 280,
+        "median_device_ms": 0.3597399999999997
+      },
+      "FusedInferAttentionScore": {
+        "median_count": 70,
+        "median_device_ms": 4.9067599999999985
+      },
+      "GatherV3": {
+        "median_count": 561,
+        "median_device_ms": 11.767540000000002
+      },
+      "LayerNormV3": {
+        "median_count": 142,
+        "median_device_ms": 4.756499999999999
+      },
+      "Log": {
+        "median_count": 1,
+        "median_device_ms": 0.00148
+      },
+      "MatMulV2": {
+        "median_count": 280,
+        "median_device_ms": 8.643579999999998
+      },
+      "MemSet": {
+        "median_count": 840,
+        "median_device_ms": 9.076539999999998
+      },
+      "Mul": {
+        "median_count": 2,
+        "median_device_ms": 0.019700000000000002
+      },
+      "Muls": {
+        "median_count": 1,
+        "median_device_ms": 0.03976
+      },
+      "Neg": {
+        "median_count": 1,
+        "median_device_ms": 0.00136
+      },
+      "PadV3": {
+        "median_count": 280,
+        "median_device_ms": 5.664059999999994
+      },
+      "Range": {
+        "median_count": 1,
+        "median_device_ms": 0.01018
+      },
+      "RealDiv": {
+        "median_count": 1,
+        "median_device_ms": 0.00156
+      },
+      "Relu": {
+        "median_count": 70,
+        "median_device_ms": 1.1444200000000002
+      },
+      "ScatterUpdate": {
+        "median_count": 280,
+        "median_device_ms": 12.040299999999988
+      },
+      "SelectV2": {
+        "median_count": 280,
+        "median_device_ms": 6.0628400000000005
+      },
+      "Sin": {
+        "median_count": 1,
+        "median_device_ms": 0.02444
+      },
+      "Slice": {
+        "median_count": 490,
+        "median_device_ms": 5.500420000000003
+      },
+      "TransData": {
+        "median_count": 1120,
+        "median_device_ms": 24.097140000000007
+      },
+      "Transpose": {
+        "median_count": 560,
+        "median_device_ms": 9.830560000000007
+      }
+    },
+    "top_names": [
+      {
+        "name": "trans_TransData_1",
+        "total_count": 840,
+        "total_us": 39645.18000000008
+      },
+      {
+        "name": "aclnnInplaceIndexCopy_ScatterUpdateAiCore_ScatterUpdate",
+        "total_count": 840,
+        "total_us": 36119.91999999998
+      },
+      {
+        "name": "aclnnIndexSelect_GatherV3AiCore_GatherV3",
+        "total_count": 1683,
+        "total_us": 35302.799999999974
+      },
+      {
+        "name": "aclnnAddmm_MatMulCommon_MatMulV2",
+        "total_count": 840,
+        "total_us": 25942.339999999986
+      },
+      {
+        "name": "aclnnSWhere_SelectV2AiCore_SelectV2",
+        "total_count": 840,
+        "total_us": 18169.700000000008
+      },
+      {
+        "name": "aclnnConstantPadNd_PadV3AiCore_PadV3",
+        "total_count": 840,
+        "total_us": 16989.320000000014
+      },
+      {
+        "name": "aclnnAdd_TransposeAiCore_Transpose",
+        "total_count": 840,
+        "total_us": 15456.88
+      },
+      {
+        "name": "FusedInferAttentionScore",
+        "total_count": 210,
+        "total_us": 14713.860000000002
+      },
+      {
+        "name": "aclnnLayerNormWithImplMode_LayerNormV3WithImplMode_LayerNormV3",
+        "total_count": 426,
+        "total_us": 14267.360000000004
+      },
+      {
+        "name": "aclnnConstantPadNd_TransposeAiCore_Transpose",
+        "total_count": 840,
+        "total_us": 14020.840000000002
+      },
+      {
+        "name": "aclnnAdd_AddAiCore_Add",
+        "total_count": 1470,
+        "total_us": 13641.060000000021
+      },
+      {
+        "name": "trans_TransData_0",
+        "total_count": 840,
+        "total_us": 13314.679999999984
+      },
+      {
+        "name": "Conv2D1",
+        "total_count": 840,
+        "total_us": 12004.440000000006
+      },
+      {
+        "name": "trans_TransData_1/TransData_MemSet",
+        "total_count": 840,
+        "total_us": 11445.040000000019
+      },
+      {
+        "name": "aclnnIndexSelect_SliceAiCore_Slice",
+        "total_count": 840,
+        "total_us": 11248.46
+      },
+      {
+        "name": "aclnnConstantPadNd_PadV3AiCore_MemSet",
+        "total_count": 840,
+        "total_us": 10755.760000000002
+      },
+      {
+        "name": "trans_TransData_2",
+        "total_count": 840,
+        "total_us": 10152.019999999986
+      },
+      {
+        "name": "trans_TransData_1/TransData",
+        "total_count": 840,
+        "total_us": 9181.640000000001
+      },
+      {
+        "name": "trans_TransData_1_MemSet",
+        "total_count": 840,
+        "total_us": 5035.220000000004
+      },
+      {
+        "name": "aclnnInplaceCopy_SliceAiCore_Slice",
+        "total_count": 420,
+        "total_us": 4207.379999999995
+      },
+      {
+        "name": "aclnnRelu_Relu_Relu",
+        "total_count": 210,
+        "total_us": 3433.900000000003
+      },
+      {
+        "name": "aclnnLayerNormWithImplMode_CastAiCore_Cast",
+        "total_count": 852,
+        "total_us": 1244.6800000000062
+      },
+      {
+        "name": "aclnnAddmm_CastAiCore_Cast",
+        "total_count": 840,
+        "total_us": 1209.6200000000015
+      },
+      {
+        "name": "aclnnInplaceFillScalar_FillAiCore_Fill",
+        "total_count": 840,
+        "total_us": 1078.8400000000026
+      },
+      {
+        "name": "aclnnContiguous_SliceAiCore_Slice",
+        "total_count": 210,
+        "total_us": 1055.4399999999996
+      },
+      {
+        "name": "aclnnMuls_Muls_Muls",
+        "total_count": 3,
+        "total_us": 119.28
+      },
+      {
+        "name": "aclnnSin_SinAiCore_Sin",
+        "total_count": 3,
+        "total_us": 73.53999999999999
+      },
+      {
+        "name": "aclnnCos_CosAiCore_Cos",
+        "total_count": 3,
+        "total_us": 72.74
+      },
+      {
+        "name": "aclnnMul_MulAiCore_Mul",
+        "total_count": 6,
+        "total_us": 59.120000000000005
+      },
+      {
+        "name": "aclnnCat_ConcatD_ConcatD",
+        "total_count": 3,
+        "total_us": 38.04
+      },
+      {
+        "name": "aclnnArange_ArangeAiCore_Range",
+        "total_count": 3,
+        "total_us": 30.6
+      },
+      {
+        "name": "aclnnInplaceCopy_CastAiCore_Cast",
+        "total_count": 6,
+        "total_us": 12.039999999999997
+      },
+      {
+        "name": "aclnnExp_ExpAiCore_Exp",
+        "total_count": 3,
+        "total_us": 5.18
+      },
+      {
+        "name": "aclnnDivs_RealDivAiCore_RealDiv",
+        "total_count": 3,
+        "total_us": 4.640000000000001
+      },
+      {
+        "name": "aclnnLog_LogAiCore_Log",
+        "total_count": 3,
+        "total_us": 4.58
+      },
+      {
+        "name": "aclnnNeg_NegAiCore_Neg",
+        "total_count": 3,
+        "total_us": 4.1000000000000005
+      }
+    ]
+  },
+  "native": {
+    "steps": [
+      "2",
+      "3",
+      "4"
+    ],
+    "tasks_per_step": {
+      "2": 17310,
+      "3": 17310,
+      "4": 17310
+    },
+    "device_task_sum_ms_per_step": {
+      "2": 241.34270000000006,
+      "3": 241.48260000000013,
+      "4": 241.46459999999962
+    },
+    "types": {
+      "Add": {
+        "median_count": 1330,
+        "median_device_ms": 10.386199999999983
+      },
+      "Cast": {
+        "median_count": 566,
+        "median_device_ms": 0.8188
+      },
+      "ConcatD": {
+        "median_count": 1,
+        "median_device_ms": 0.01276
+      },
+      "Conv2D": {
+        "median_count": 1120,
+        "median_device_ms": 7.37716
+      },
+      "Cos": {
+        "median_count": 1,
+        "median_device_ms": 0.02346
+      },
+      "Exp": {
+        "median_count": 1,
+        "median_device_ms": 0.0014199999999999998
+      },
+      "FusedInferAttentionScore": {
+        "median_count": 70,
+        "median_device_ms": 4.90724
+      },
+      "GatherV3": {
+        "median_count": 1,
+        "median_device_ms": 0.02032
+      },
+      "LayerNormV3": {
+        "median_count": 142,
+        "median_device_ms": 4.86782
+      },
+      "Log": {
+        "median_count": 1,
+        "median_device_ms": 0.00148
+      },
+      "MatMulV2": {
+        "median_count": 280,
+        "median_device_ms": 8.776299999999999
+      },
+      "MemSet": {
+        "median_count": 3360,
+        "median_device_ms": 37.48131999999995
+      },
+      "Mul": {
+        "median_count": 2,
+        "median_device_ms": 0.019440000000000002
+      },
+      "Muls": {
+        "median_count": 1,
+        "median_device_ms": 0.031120000000000002
+      },
+      "Neg": {
+        "median_count": 1,
+        "median_device_ms": 0.00136
+      },
+      "PadV3": {
+        "median_count": 1120,
+        "median_device_ms": 18.553180000000026
+      },
+      "Range": {
+        "median_count": 1,
+        "median_device_ms": 0.010199999999999999
+      },
+      "RealDiv": {
+        "median_count": 1,
+        "median_device_ms": 0.0016200000000000001
+      },
+      "Relu": {
+        "median_count": 70,
+        "median_device_ms": 1.0877999999999997
+      },
+      "Sin": {
+        "median_count": 1,
+        "median_device_ms": 0.0263
+      },
+      "Slice": {
+        "median_count": 2450,
+        "median_device_ms": 8.76940000000004
+      },
+      "TensorMove": {
+        "median_count": 70,
+        "median_device_ms": 0.53066
+      },
+      "TransData": {
+        "median_count": 4480,
+        "median_device_ms": 98.62428
+      },
+      "Transpose": {
+        "median_count": 2240,
+        "median_device_ms": 39.03183999999995
+      }
+    },
+    "top_names": [
+      {
+        "name": "trans_TransData_1",
+        "total_count": 3360,
+        "total_us": 160309.43999999994
+      },
+      {
+        "name": "aclnnConstantPadNd_TransposeAiCore_Transpose",
+        "total_count": 3360,
+        "total_us": 61556.24000000006
+      },
+      {
+        "name": "aclnnConstantPadNd_PadV3AiCore_PadV3",
+        "total_count": 3360,
+        "total_us": 55661.560000000056
+      },
+      {
+        "name": "aclnnAdd_TransposeAiCore_Transpose",
+        "total_count": 3360,
+        "total_us": 55600.31999999988
+      },
+      {
+        "name": "trans_TransData_0",
+        "total_count": 3360,
+        "total_us": 51891.23999999988
+      },
+      {
+        "name": "trans_TransData_1/TransData_MemSet",
+        "total_count": 3360,
+        "total_us": 46748.49999999989
+      },
+      {
+        "name": "trans_TransData_2",
+        "total_count": 3360,
+        "total_us": 46129.640000000014
+      },
+      {
+        "name": "aclnnConstantPadNd_PadV3AiCore_MemSet",
+        "total_count": 3360,
+        "total_us": 45725.15999999997
+      },
+      {
+        "name": "trans_TransData_1/TransData",
+        "total_count": 3360,
+        "total_us": 37584.520000000004
+      },
+      {
+        "name": "aclnnAdd_AddAiCore_Add",
+        "total_count": 3990,
+        "total_us": 31158.000000000007
+      },
+      {
+        "name": "aclnnAddmm_MatMulCommon_MatMulV2",
+        "total_count": 840,
+        "total_us": 26318.880000000005
+      },
+      {
+        "name": "Conv2D1",
+        "total_count": 3360,
+        "total_us": 22130.060000000023
+      },
+      {
+        "name": "trans_TransData_1_MemSet",
+        "total_count": 3360,
+        "total_us": 19997.09999999997
+      },
+      {
+        "name": "FusedInferAttentionScore",
+        "total_count": 210,
+        "total_us": 14795.999999999995
+      },
+      {
+        "name": "aclnnLayerNormWithImplMode_LayerNormV3WithImplMode_LayerNormV3",
+        "total_count": 426,
+        "total_us": 14595.92
+      },
+      {
+        "name": "aclnnConstantPadNd_SliceAiCore_Slice",
+        "total_count": 3360,
+        "total_us": 10858.500000000022
+      },
+      {
+        "name": "aclnnAdd_SliceAiCore_Slice",
+        "total_count": 3360,
+        "total_us": 10728.400000000061
+      },
+      {
+        "name": "aclnnInplaceCopy_SliceAiCore_Slice",
+        "total_count": 420,
+        "total_us": 3675.3599999999956
+      },
+      {
+        "name": "aclnnRelu_Relu_Relu",
+        "total_count": 210,
+        "total_us": 3263.4999999999964
+      },
+      {
+        "name": "aclnnInplaceCopy_TensorMoveAiCore_TensorMove",
+        "total_count": 210,
+        "total_us": 1604.2199999999993
+      },
+      {
+        "name": "aclnnLayerNormWithImplMode_CastAiCore_Cast",
+        "total_count": 852,
+        "total_us": 1249.3600000000065
+      },
+      {
+        "name": "aclnnAddmm_CastAiCore_Cast",
+        "total_count": 840,
+        "total_us": 1194.7400000000032
+      },
+      {
+        "name": "aclnnContiguous_SliceAiCore_Slice",
+        "total_count": 210,
+        "total_us": 1052.9599999999996
+      },
+      {
+        "name": "aclnnMuls_Muls_Muls",
+        "total_count": 3,
+        "total_us": 93.34
+      },
+      {
+        "name": "aclnnSin_SinAiCore_Sin",
+        "total_count": 3,
+        "total_us": 78.04
+      },
+      {
+        "name": "aclnnCos_CosAiCore_Cos",
+        "total_count": 3,
+        "total_us": 70.9
+      },
+      {
+        "name": "aclnnIndexSelect_GatherV3AiCore_GatherV3",
+        "total_count": 3,
+        "total_us": 60.800000000000004
+      },
+      {
+        "name": "aclnnMul_MulAiCore_Mul",
+        "total_count": 6,
+        "total_us": 58.120000000000005
+      },
+      {
+        "name": "aclnnCat_ConcatD_ConcatD",
+        "total_count": 3,
+        "total_us": 38.5
+      },
+      {
+        "name": "aclnnArange_ArangeAiCore_Range",
+        "total_count": 3,
+        "total_us": 30.84
+      },
+      {
+        "name": "aclnnInplaceCopy_CastAiCore_Cast",
+        "total_count": 6,
+        "total_us": 11.760000000000002
+      },
+      {
+        "name": "aclnnDivs_RealDivAiCore_RealDiv",
+        "total_count": 3,
+        "total_us": 5.1
+      },
+      {
+        "name": "aclnnLog_LogAiCore_Log",
+        "total_count": 3,
+        "total_us": 4.48
+      },
+      {
+        "name": "aclnnExp_ExpAiCore_Exp",
+        "total_count": 3,
+        "total_us": 4.34
+      },
+      {
+        "name": "aclnnNeg_NegAiCore_Neg",
+        "total_count": 3,
+        "total_us": 4.0600000000000005
+      }
+    ]
+  },
+  "padded": {
+    "steps": [
+      "2",
+      "3",
+      "4"
+    ],
+    "tasks_per_step": {
+      "2": 2820,
+      "3": 2820,
+      "4": 2820
+    },
+    "device_task_sum_ms_per_step": {
+      "2": 70.63372,
+      "3": 70.63536,
+      "4": 70.56904
+    },
+    "types": {
+      "Add": {
+        "median_count": 280,
+        "median_device_ms": 2.953479999999998
+      },
+      "Cast": {
+        "median_count": 566,
+        "median_device_ms": 0.8195400000000003
+      },
+      "ConcatD": {
+        "median_count": 1,
+        "median_device_ms": 0.01368
+      },
+      "Conv2D": {
+        "median_count": 70,
+        "median_device_ms": 2.9805200000000003
+      },
+      "Cos": {
+        "median_count": 1,
+        "median_device_ms": 0.02376
+      },
+      "Exp": {
+        "median_count": 1,
+        "median_device_ms": 0.0015
+      },
+      "Fill": {
+        "median_count": 70,
+        "median_device_ms": 0.09174000000000002
+      },
+      "FusedInferAttentionScore": {
+        "median_count": 70,
+        "median_device_ms": 4.8584999999999985
+      },
+      "GatherV3": {
+        "median_count": 141,
+        "median_device_ms": 13.981239999999989
+      },
+      "LayerNormV3": {
+        "median_count": 142,
+        "median_device_ms": 4.709599999999998
+      },
+      "Log": {
+        "median_count": 1,
+        "median_device_ms": 0.0014399999999999999
+      },
+      "MatMulV2": {
+        "median_count": 280,
+        "median_device_ms": 8.605319999999999
+      },
+      "MemSet": {
+        "median_count": 210,
+        "median_device_ms": 2.2230000000000008
+      },
+      "Mul": {
+        "median_count": 2,
+        "median_device_ms": 0.019899999999999998
+      },
+      "Muls": {
+        "median_count": 1,
+        "median_device_ms": 0.057159999999999996
+      },
+      "Neg": {
+        "median_count": 1,
+        "median_device_ms": 0.00136
+      },
+      "PadV3": {
+        "median_count": 70,
+        "median_device_ms": 2.1481800000000004
+      },
+      "Range": {
+        "median_count": 1,
+        "median_device_ms": 0.010199999999999999
+      },
+      "RealDiv": {
+        "median_count": 1,
+        "median_device_ms": 0.00164
+      },
+      "Relu": {
+        "median_count": 70,
+        "median_device_ms": 1.1321199999999996
+      },
+      "ScatterUpdate": {
+        "median_count": 70,
+        "median_device_ms": 8.2902
+      },
+      "SelectV2": {
+        "median_count": 70,
+        "median_device_ms": 3.1138600000000016
+      },
+      "Sin": {
+        "median_count": 1,
+        "median_device_ms": 0.02332
+      },
+      "Slice": {
+        "median_count": 280,
+        "median_device_ms": 2.6832
+      },
+      "TransData": {
+        "median_count": 280,
+        "median_device_ms": 7.1585000000000045
+      },
+      "Transpose": {
+        "median_count": 140,
+        "median_device_ms": 4.706380000000002
+      }
+    },
+    "top_names": [
+      {
+        "name": "aclnnIndexSelect_GatherV3AiCore_GatherV3",
+        "total_count": 423,
+        "total_us": 41948.05999999999
+      },
+      {
+        "name": "aclnnAddmm_MatMulCommon_MatMulV2",
+        "total_count": 840,
+        "total_us": 25814.240000000016
+      },
+      {
+        "name": "aclnnInplaceIndexCopy_ScatterUpdateAiCore_ScatterUpdate",
+        "total_count": 210,
+        "total_us": 24856.740000000016
+      },
+      {
+        "name": "FusedInferAttentionScore",
+        "total_count": 210,
+        "total_us": 14599.620000000006
+      },
+      {
+        "name": "aclnnLayerNormWithImplMode_LayerNormV3WithImplMode_LayerNormV3",
+        "total_count": 426,
+        "total_us": 14128.78
+      },
+      {
+        "name": "trans_TransData_1",
+        "total_count": 210,
+        "total_us": 9677.340000000004
+      },
+      {
+        "name": "aclnnSWhere_SelectV2AiCore_SelectV2",
+        "total_count": 210,
+        "total_us": 9343.419999999995
+      },
+      {
+        "name": "Conv2D1",
+        "total_count": 210,
+        "total_us": 8940.799999999992
+      },
+      {
+        "name": "aclnnAdd_AddAiCore_Add",
+        "total_count": 840,
+        "total_us": 8851.299999999996
+      },
+      {
+        "name": "aclnnConstantPadNd_TransposeAiCore_Transpose",
+        "total_count": 210,
+        "total_us": 7641.240000000002
+      },
+      {
+        "name": "aclnnAdd_TransposeAiCore_Transpose",
+        "total_count": 210,
+        "total_us": 6485.220000000006
+      },
+      {
+        "name": "aclnnConstantPadNd_PadV3AiCore_PadV3",
+        "total_count": 210,
+        "total_us": 6448.220000000003
+      },
+      {
+        "name": "trans_TransData_0",
+        "total_count": 210,
+        "total_us": 5649.339999999999
+      },
+      {
+        "name": "aclnnInplaceCopy_SliceAiCore_Slice",
+        "total_count": 420,
+        "total_us": 4321.220000000009
+      },
+      {
+        "name": "trans_TransData_2",
+        "total_count": 210,
+        "total_us": 3858.160000000002
+      },
+      {
+        "name": "aclnnRelu_Relu_Relu",
+        "total_count": 210,
+        "total_us": 3396.180000000001
+      },
+      {
+        "name": "trans_TransData_1/TransData_MemSet",
+        "total_count": 210,
+        "total_us": 2705.320000000003
+      },
+      {
+        "name": "aclnnConstantPadNd_PadV3AiCore_MemSet",
+        "total_count": 210,
+        "total_us": 2681.5400000000036
+      },
+      {
+        "name": "aclnnIndexSelect_SliceAiCore_Slice",
+        "total_count": 210,
+        "total_us": 2670.6399999999976
+      },
+      {
+        "name": "trans_TransData_1/TransData",
+        "total_count": 210,
+        "total_us": 2306.6399999999994
+      },
+      {
+        "name": "trans_TransData_1_MemSet",
+        "total_count": 210,
+        "total_us": 1255.4999999999998
+      },
+      {
+        "name": "aclnnLayerNormWithImplMode_CastAiCore_Cast",
+        "total_count": 852,
+        "total_us": 1246.7200000000062
+      },
+      {
+        "name": "aclnnAddmm_CastAiCore_Cast",
+        "total_count": 840,
+        "total_us": 1200.980000000002
+      },
+      {
+        "name": "aclnnContiguous_SliceAiCore_Slice",
+        "total_count": 210,
+        "total_us": 1057.1599999999992
+      },
+      {
+        "name": "aclnnInplaceFillScalar_FillAiCore_Fill",
+        "total_count": 210,
+        "total_us": 274.90000000000015
+      },
+      {
+        "name": "aclnnMuls_Muls_Muls",
+        "total_count": 3,
+        "total_us": 171.26
+      },
+      {
+        "name": "aclnnCos_CosAiCore_Cos",
+        "total_count": 3,
+        "total_us": 71.30000000000001
+      },
+      {
+        "name": "aclnnSin_SinAiCore_Sin",
+        "total_count": 3,
+        "total_us": 70.8
+      },
+      {
+        "name": "aclnnMul_MulAiCore_Mul",
+        "total_count": 6,
+        "total_us": 64.5
+      },
+      {
+        "name": "aclnnCat_ConcatD_ConcatD",
+        "total_count": 3,
+        "total_us": 40.36
+      },
+      {
+        "name": "aclnnArange_ArangeAiCore_Range",
+        "total_count": 3,
+        "total_us": 30.599999999999998
+      },
+      {
+        "name": "aclnnInplaceCopy_CastAiCore_Cast",
+        "total_count": 6,
+        "total_us": 12.02
+      },
+      {
+        "name": "aclnnDivs_RealDivAiCore_RealDiv",
+        "total_count": 3,
+        "total_us": 4.88
+      },
+      {
+        "name": "aclnnLog_LogAiCore_Log",
+        "total_count": 3,
+        "total_us": 4.52
+      },
+      {
+        "name": "aclnnExp_ExpAiCore_Exp",
+        "total_count": 3,
+        "total_us": 4.4399999999999995
+      },
+      {
+        "name": "aclnnNeg_NegAiCore_Neg",
+        "total_count": 3,
+        "total_us": 4.16
+      }
+    ]
+  }
+}

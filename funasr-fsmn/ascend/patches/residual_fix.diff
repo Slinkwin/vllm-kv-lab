@@ -1,0 +1,13 @@
+--- results/n04_kernel_revision/original_kernel.py	2026-12-22 23:08:19.189853997 +0800
++++ results/n04_kernel_revision/revised_kernel.py	2026-12-22 23:08:20.901877292 +0800
+@@ -416,7 +416,9 @@
+     plan: TilePlan,
+     out: torch.Tensor | None = None,
+     specialize: bool = True,
+-    reuse_center: bool = True,
++    # On Triton Ascend 3.2.2 + 910B4, the loop-carried center-tap residual
++    # produced incorrect values. A separate residual load is bit-exact.
++    reuse_center: bool = False,
+     round_before_add: bool = True,
+     vectorcore_override: int | None = None,
+ ) -> torch.Tensor:

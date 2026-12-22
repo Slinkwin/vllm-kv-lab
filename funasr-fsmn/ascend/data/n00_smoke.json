@@ -1,0 +1,85 @@
+{
+  "npu_device": {
+    "status": "pass",
+    "detail": {
+      "torch": "2.10.0+cpu",
+      "torch_npu": "2.10.0.post4",
+      "arch": "aarch64",
+      "device_count": 1,
+      "device_name": "Ascend910B4",
+      "mem_free_gib": 29.09,
+      "mem_total_gib": 29.49
+    }
+  },
+  "bf16_depthwise_conv1d": {
+    "status": "pass",
+    "detail": {
+      "batched_shape": [
+        16,
+        512,
+        128
+      ],
+      "qkv_slice_stride": [
+        1536,
+        1
+      ],
+      "vs_cpu_fp32_max_abs": 0.0,
+      "vs_cpu_fp32_mean_abs": 0.0,
+      "storage_formats": {
+        "value": 2,
+        "weight": 2,
+        "output": 2
+      }
+    }
+  },
+  "fia_tnd_isolation": {
+    "status": "pass",
+    "detail": {
+      "sanm_4x128": {
+        "working_seq_len_mode": "list_int",
+        "out_shape": [
+          200,
+          4,
+          128
+        ],
+        "sample0_isolation_max_diff": 0.0,
+        "vs_sdpa_ref_max_abs": 0.003057,
+        "skipped_errors": {}
+      },
+      "adaptor_8x128": {
+        "working_seq_len_mode": "list_int",
+        "out_shape": [
+          200,
+          8,
+          128
+        ],
+        "sample0_isolation_max_diff": 0.0,
+        "vs_sdpa_ref_max_abs": 0.003679,
+        "skipped_errors": {}
+      }
+    }
+  },
+  "vllm_ascend_imports": {
+    "status": "pass",
+    "detail": {
+      "vllm_version": "0.27.1",
+      "vllm_ascend_version": "unknown",
+      "funasr_file": "vllm/model_executor/models/funasr.py",
+      "ascend_mm_attention_file": "vllm_ascend/ops/mm_encoder_attention.py",
+      "funasr_has_encoder_graph_proto": false
+    }
+  },
+  "audio_dependencies": {
+    "status": "pass",
+    "detail": {
+      "soundfile": "0.14.0",
+      "safetensors": "0.8.0",
+      "torchaudio": "2.10.0",
+      "fbank_shape": [
+        98,
+        80
+      ],
+      "processor": "FunASRFeatureExtractor"
+    }
+  }
+}

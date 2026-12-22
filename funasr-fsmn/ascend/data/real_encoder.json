@@ -1,0 +1,6954 @@
+[
+  {
+    "batch": 16,
+    "offset": 0,
+    "lengths": [
+      162,
+      88,
+      48,
+      168,
+      408,
+      149,
+      176,
+      54,
+      67,
+      188,
+      72,
+      147,
+      63,
+      37,
+      156,
+      124
+    ],
+    "total_frames": 2107,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 428.0565490722656,
+          "wall_ms": 428.6909520160407
+        },
+        {
+          "stream_ms": 417.10809326171875,
+          "wall_ms": 417.40264906547964
+        },
+        {
+          "stream_ms": 412.5042419433594,
+          "wall_ms": 412.7212150488049
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 136.58631896972656,
+          "wall_ms": 136.9624799117446
+        },
+        {
+          "stream_ms": 134.81617736816406,
+          "wall_ms": 138.33823916502297
+        },
+        {
+          "stream_ms": 130.30599975585938,
+          "wall_ms": 130.5179928895086
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 129.13409423828125,
+          "wall_ms": 129.84248413704336
+        },
+        {
+          "stream_ms": 130.2218017578125,
+          "wall_ms": 130.60888391919434
+        },
+        {
+          "stream_ms": 125.15328216552734,
+          "wall_ms": 128.39885405264795
+        }
+      ]
+    },
+    "memory": {
+      "native": 119613952,
+      "padded": 119707136,
+      "triton": 119614464
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 16,
+    "lengths": [
+      86,
+      63,
+      56,
+      56,
+      55,
+      141,
+      113,
+      95,
+      170,
+      63,
+      69,
+      180,
+      151,
+      144,
+      177,
+      211
+    ],
+    "total_frames": 1830,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 415.5268859863281,
+          "wall_ms": 416.26673308201134
+        },
+        {
+          "stream_ms": 399.49749755859375,
+          "wall_ms": 400.0081929843873
+        },
+        {
+          "stream_ms": 405.7001037597656,
+          "wall_ms": 406.0761258006096
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 126.99742126464844,
+          "wall_ms": 127.27851886302233
+        },
+        {
+          "stream_ms": 124.796142578125,
+          "wall_ms": 125.27050287462771
+        },
+        {
+          "stream_ms": 125.8158187866211,
+          "wall_ms": 126.16740399971604
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 124.97118377685547,
+          "wall_ms": 125.353162875399
+        },
+        {
+          "stream_ms": 121.43266296386719,
+          "wall_ms": 121.73186498694122
+        },
+        {
+          "stream_ms": 121.76618194580078,
+          "wall_ms": 122.17717990279198
+        }
+      ]
+    },
+    "memory": {
+      "native": 116722176,
+      "padded": 116782592,
+      "triton": 116722688
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 32,
+    "lengths": [
+      167,
+      78,
+      58,
+      114,
+      188,
+      152,
+      134,
+      61,
+      299,
+      45,
+      334,
+      55,
+      93,
+      73,
+      305,
+      123
+    ],
+    "total_frames": 2279,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 395.8739013671875,
+          "wall_ms": 396.61049796268344
+        },
+        {
+          "stream_ms": 409.9844055175781,
+          "wall_ms": 410.223811166361
+        },
+        {
+          "stream_ms": 406.5849304199219,
+          "wall_ms": 407.2256211657077
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 129.7796630859375,
+          "wall_ms": 130.23162889294326
+        },
+        {
+          "stream_ms": 131.03701782226562,
+          "wall_ms": 131.34379405528307
+        },
+        {
+          "stream_ms": 125.29882049560547,
+          "wall_ms": 125.64772716723382
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 130.24313354492188,
+          "wall_ms": 130.62842399813235
+        },
+        {
+          "stream_ms": 129.1800537109375,
+          "wall_ms": 129.79415291920304
+        },
+        {
+          "stream_ms": 122.86054229736328,
+          "wall_ms": 123.08494281023741
+        }
+      ]
+    },
+    "memory": {
+      "native": 121409536,
+      "padded": 121495040,
+      "triton": 121410560
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 48,
+    "lengths": [
+      137,
+      54,
+      147,
+      37,
+      107,
+      87,
+      86,
+      80,
+      45,
+      68,
+      36,
+      121,
+      106,
+      175,
+      104,
+      63
+    ],
+    "total_frames": 1453,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 395.23382568359375,
+          "wall_ms": 395.7567058969289
+        },
+        {
+          "stream_ms": 402.9704284667969,
+          "wall_ms": 403.29545782878995
+        },
+        {
+          "stream_ms": 431.1197204589844,
+          "wall_ms": 431.53619882650673
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 122.70496368408203,
+          "wall_ms": 122.9267711751163
+        },
+        {
+          "stream_ms": 122.41216278076172,
+          "wall_ms": 122.59872606955469
+        },
+        {
+          "stream_ms": 130.5928192138672,
+          "wall_ms": 130.933518987149
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.59452056884766,
+          "wall_ms": 120.82429206930101
+        },
+        {
+          "stream_ms": 120.50653839111328,
+          "wall_ms": 123.6747910734266
+        },
+        {
+          "stream_ms": 124.90825653076172,
+          "wall_ms": 125.62791700474918
+        }
+      ]
+    },
+    "memory": {
+      "native": 112785920,
+      "padded": 112835072,
+      "triton": 112786432
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 64,
+    "lengths": [
+      57,
+      251,
+      95,
+      49,
+      44,
+      144,
+      63,
+      60,
+      49,
+      125,
+      63,
+      59,
+      36,
+      77,
+      146,
+      53
+    ],
+    "total_frames": 1371,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 417.10650634765625,
+          "wall_ms": 417.4050888977945
+        },
+        {
+          "stream_ms": 411.5474853515625,
+          "wall_ms": 411.84572293423116
+        },
+        {
+          "stream_ms": 410.74664306640625,
+          "wall_ms": 411.20111499913037
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 127.71617889404297,
+          "wall_ms": 127.94309901073575
+        },
+        {
+          "stream_ms": 125.84954071044922,
+          "wall_ms": 126.0944230016321
+        },
+        {
+          "stream_ms": 126.4540023803711,
+          "wall_ms": 126.67223089374602
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 123.27606201171875,
+          "wall_ms": 123.47472785040736
+        },
+        {
+          "stream_ms": 125.1790771484375,
+          "wall_ms": 125.45408494770527
+        },
+        {
+          "stream_ms": 123.55306243896484,
+          "wall_ms": 123.82405297830701
+        }
+      ]
+    },
+    "memory": {
+      "native": 111930368,
+      "padded": 111989248,
+      "triton": 111930880
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 80,
+    "lengths": [
+      168,
+      228,
+      105,
+      327,
+      267,
+      66,
+      80,
+      61,
+      336,
+      373,
+      159,
+      58,
+      57,
+      160,
+      89,
+      77
+    ],
+    "total_frames": 2611,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 408.9836730957031,
+          "wall_ms": 409.2506489250809
+        },
+        {
+          "stream_ms": 427.342041015625,
+          "wall_ms": 427.68223700113595
+        },
+        {
+          "stream_ms": 420.6909484863281,
+          "wall_ms": 420.9887469187379
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 129.2741241455078,
+          "wall_ms": 129.56044008024037
+        },
+        {
+          "stream_ms": 134.4235382080078,
+          "wall_ms": 134.8034010734409
+        },
+        {
+          "stream_ms": 133.5645751953125,
+          "wall_ms": 133.8904791045934
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 131.20875549316406,
+          "wall_ms": 131.4491059165448
+        },
+        {
+          "stream_ms": 132.13340759277344,
+          "wall_ms": 132.40255904383957
+        },
+        {
+          "stream_ms": 132.193359375,
+          "wall_ms": 132.62600195594132
+        }
+      ]
+    },
+    "memory": {
+      "native": 124875264,
+      "padded": 124971520,
+      "triton": 124876288
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 96,
+    "lengths": [
+      62,
+      135,
+      269,
+      153,
+      45,
+      44,
+      101,
+      154,
+      232,
+      167,
+      88,
+      59,
+      138,
+      54,
+      44,
+      98
+    ],
+    "total_frames": 1843,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 397.47442626953125,
+          "wall_ms": 398.2263198122382
+        },
+        {
+          "stream_ms": 400.96612548828125,
+          "wall_ms": 401.3338219374418
+        },
+        {
+          "stream_ms": 404.58087158203125,
+          "wall_ms": 404.9052600748837
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 124.26988220214844,
+          "wall_ms": 124.6274330187589
+        },
+        {
+          "stream_ms": 124.02516174316406,
+          "wall_ms": 125.28877193108201
+        },
+        {
+          "stream_ms": 125.2735595703125,
+          "wall_ms": 125.58499607257545
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 121.58110046386719,
+          "wall_ms": 121.79178488440812
+        },
+        {
+          "stream_ms": 121.23275756835938,
+          "wall_ms": 122.96516099013388
+        },
+        {
+          "stream_ms": 122.59977722167969,
+          "wall_ms": 127.02818610705435
+        }
+      ]
+    },
+    "memory": {
+      "native": 116857344,
+      "padded": 116926464,
+      "triton": 116857856
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 112,
+    "lengths": [
+      108,
+      137,
+      111,
+      130,
+      71,
+      189,
+      39,
+      146,
+      50,
+      343,
+      57,
+      136,
+      474,
+      56,
+      84,
+      58
+    ],
+    "total_frames": 2189,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 416.3171691894531,
+          "wall_ms": 416.74679005518556
+        },
+        {
+          "stream_ms": 407.67840576171875,
+          "wall_ms": 408.01995201036334
+        },
+        {
+          "stream_ms": 395.9387512207031,
+          "wall_ms": 396.1514208931476
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 134.62191772460938,
+          "wall_ms": 135.07584505714476
+        },
+        {
+          "stream_ms": 132.1094970703125,
+          "wall_ms": 135.02178410999477
+        },
+        {
+          "stream_ms": 125.7979965209961,
+          "wall_ms": 126.83092290535569
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 132.7311248779297,
+          "wall_ms": 133.00810707733035
+        },
+        {
+          "stream_ms": 127.23316192626953,
+          "wall_ms": 127.51180306077003
+        },
+        {
+          "stream_ms": 123.435302734375,
+          "wall_ms": 123.8384828902781
+        }
+      ]
+    },
+    "memory": {
+      "native": 120470016,
+      "padded": 120574464,
+      "triton": 120471040
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 128,
+    "lengths": [
+      148,
+      253,
+      58,
+      278,
+      236,
+      174,
+      40,
+      80,
+      275,
+      134,
+      154,
+      73,
+      67,
+      54,
+      60,
+      245
+    ],
+    "total_frames": 2329,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 422.53729248046875,
+          "wall_ms": 423.32399799488485
+        },
+        {
+          "stream_ms": 429.1266174316406,
+          "wall_ms": 429.47650188580155
+        },
+        {
+          "stream_ms": 423.4781188964844,
+          "wall_ms": 424.6128860395402
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 131.51075744628906,
+          "wall_ms": 132.28687713854015
+        },
+        {
+          "stream_ms": 133.35252380371094,
+          "wall_ms": 133.94945883192122
+        },
+        {
+          "stream_ms": 132.09083557128906,
+          "wall_ms": 132.9245159868151
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 130.57554626464844,
+          "wall_ms": 130.8120780158788
+        },
+        {
+          "stream_ms": 133.52142333984375,
+          "wall_ms": 133.92968894913793
+        },
+        {
+          "stream_ms": 128.0074005126953,
+          "wall_ms": 128.2393930014223
+        }
+      ]
+    },
+    "memory": {
+      "native": 121931264,
+      "padded": 122009600,
+      "triton": 121932288
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998211860657
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998211860657
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998211860657
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 144,
+    "lengths": [
+      150,
+      191,
+      73,
+      104,
+      91,
+      57,
+      188,
+      198,
+      51,
+      35,
+      263,
+      103,
+      38,
+      60,
+      97,
+      118
+    ],
+    "total_frames": 1817,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 421.09649658203125,
+          "wall_ms": 421.4390330016613
+        },
+        {
+          "stream_ms": 420.5802001953125,
+          "wall_ms": 420.89080600999296
+        },
+        {
+          "stream_ms": 424.0615539550781,
+          "wall_ms": 424.6698268689215
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 133.9120330810547,
+          "wall_ms": 134.3684948515147
+        },
+        {
+          "stream_ms": 129.9528350830078,
+          "wall_ms": 130.16917905770242
+        },
+        {
+          "stream_ms": 130.2500762939453,
+          "wall_ms": 130.7384360115975
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 130.75929260253906,
+          "wall_ms": 131.09102100133896
+        },
+        {
+          "stream_ms": 126.13130187988281,
+          "wall_ms": 127.53554293885827
+        },
+        {
+          "stream_ms": 125.9648208618164,
+          "wall_ms": 126.34817603975534
+        }
+      ]
+    },
+    "memory": {
+      "native": 116585984,
+      "padded": 116654080,
+      "triton": 116586496
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 160,
+    "lengths": [
+      55,
+      188,
+      408,
+      269,
+      118,
+      66,
+      44,
+      127,
+      88,
+      99,
+      293,
+      49,
+      255,
+      72,
+      142,
+      86
+    ],
+    "total_frames": 2359,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 408.228271484375,
+          "wall_ms": 408.5221791174263
+        },
+        {
+          "stream_ms": 415.4119567871094,
+          "wall_ms": 416.08605114743114
+        },
+        {
+          "stream_ms": 413.678466796875,
+          "wall_ms": 413.9439519494772
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 130.67153930664062,
+          "wall_ms": 130.93548896722496
+        },
+        {
+          "stream_ms": 135.6768035888672,
+          "wall_ms": 135.99960808642209
+        },
+        {
+          "stream_ms": 131.0741729736328,
+          "wall_ms": 131.71561993658543
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 136.2268829345703,
+          "wall_ms": 136.45248301327229
+        },
+        {
+          "stream_ms": 128.82467651367188,
+          "wall_ms": 133.5171740502119
+        },
+        {
+          "stream_ms": 128.68667602539062,
+          "wall_ms": 128.90183087438345
+        }
+      ]
+    },
+    "memory": {
+      "native": 122244608,
+      "padded": 122341888,
+      "triton": 122245632
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 176,
+    "lengths": [
+      140,
+      59,
+      52,
+      184,
+      65,
+      388,
+      75,
+      375,
+      187,
+      216,
+      118,
+      88,
+      234,
+      94,
+      70,
+      98
+    ],
+    "total_frames": 2443,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 424.91265869140625,
+          "wall_ms": 425.50824815407395
+        },
+        {
+          "stream_ms": 418.7458801269531,
+          "wall_ms": 419.25436398014426
+        },
+        {
+          "stream_ms": 426.5998840332031,
+          "wall_ms": 427.0828489679843
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 129.6385040283203,
+          "wall_ms": 129.83923382125795
+        },
+        {
+          "stream_ms": 128.58445739746094,
+          "wall_ms": 128.7787789478898
+        },
+        {
+          "stream_ms": 132.40231323242188,
+          "wall_ms": 135.49413089640439
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 127.1602783203125,
+          "wall_ms": 127.38566007465124
+        },
+        {
+          "stream_ms": 126.68794250488281,
+          "wall_ms": 127.05509597435594
+        },
+        {
+          "stream_ms": 128.10084533691406,
+          "wall_ms": 128.34043405018747
+        }
+      ]
+    },
+    "memory": {
+      "native": 123122176,
+      "padded": 123218944,
+      "triton": 123123200
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 192,
+    "lengths": [
+      290,
+      69,
+      81,
+      75,
+      243,
+      142,
+      84,
+      64,
+      122,
+      162,
+      74,
+      309,
+      62,
+      272,
+      126,
+      49
+    ],
+    "total_frames": 2224,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 401.4939880371094,
+          "wall_ms": 401.7382769379765
+        },
+        {
+          "stream_ms": 401.1141052246094,
+          "wall_ms": 401.6578560695052
+        },
+        {
+          "stream_ms": 401.95355224609375,
+          "wall_ms": 402.182063087821
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 122.05638122558594,
+          "wall_ms": 122.44112393818796
+        },
+        {
+          "stream_ms": 121.0189208984375,
+          "wall_ms": 121.91657698713243
+        },
+        {
+          "stream_ms": 125.10459899902344,
+          "wall_ms": 125.35340315662324
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 119.74897766113281,
+          "wall_ms": 120.05901080556214
+        },
+        {
+          "stream_ms": 119.96990203857422,
+          "wall_ms": 120.58070907369256
+        },
+        {
+          "stream_ms": 123.14730072021484,
+          "wall_ms": 123.97585506550968
+        }
+      ]
+    },
+    "memory": {
+      "native": 120835584,
+      "padded": 120916480,
+      "triton": 120836608
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 208,
+    "lengths": [
+      102,
+      125,
+      207,
+      73,
+      374,
+      77,
+      90,
+      135,
+      127,
+      161,
+      121,
+      55,
+      162,
+      156,
+      130,
+      66
+    ],
+    "total_frames": 2161,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 408.0582275390625,
+          "wall_ms": 408.47744792699814
+        },
+        {
+          "stream_ms": 408.5826416015625,
+          "wall_ms": 408.864654134959
+        },
+        {
+          "stream_ms": 403.4288330078125,
+          "wall_ms": 403.7234641145915
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 129.60781860351562,
+          "wall_ms": 129.96385502628982
+        },
+        {
+          "stream_ms": 127.85897827148438,
+          "wall_ms": 128.08414991013706
+        },
+        {
+          "stream_ms": 128.2701416015625,
+          "wall_ms": 128.56257613748312
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 126.08682250976562,
+          "wall_ms": 126.38383801095188
+        },
+        {
+          "stream_ms": 124.88632202148438,
+          "wall_ms": 128.5355759318918
+        },
+        {
+          "stream_ms": 126.62776184082031,
+          "wall_ms": 126.82190304622054
+        }
+      ]
+    },
+    "memory": {
+      "native": 120177664,
+      "padded": 120266752,
+      "triton": 120178688
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 224,
+    "lengths": [
+      62,
+      214,
+      169,
+      107,
+      170,
+      51,
+      73,
+      133,
+      186,
+      58,
+      100,
+      92,
+      87,
+      89,
+      138,
+      56
+    ],
+    "total_frames": 1785,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 394.58544921875,
+          "wall_ms": 395.9199290256947
+        },
+        {
+          "stream_ms": 399.7828674316406,
+          "wall_ms": 400.1094549894333
+        },
+        {
+          "stream_ms": 401.0586853027344,
+          "wall_ms": 401.328151114285
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 121.00367736816406,
+          "wall_ms": 121.21646804735065
+        },
+        {
+          "stream_ms": 121.83767700195312,
+          "wall_ms": 123.43941698782146
+        },
+        {
+          "stream_ms": 122.668701171875,
+          "wall_ms": 124.96679811738431
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 119.82540130615234,
+          "wall_ms": 122.6933270227164
+        },
+        {
+          "stream_ms": 120.1153793334961,
+          "wall_ms": 124.7243951074779
+        },
+        {
+          "stream_ms": 120.33365631103516,
+          "wall_ms": 120.56039902381599
+        }
+      ]
+    },
+    "memory": {
+      "native": 116251648,
+      "padded": 116311552,
+      "triton": 116252160
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 240,
+    "lengths": [
+      64,
+      81,
+      348,
+      96,
+      296,
+      147,
+      200,
+      59,
+      46,
+      45,
+      46,
+      186,
+      54,
+      141,
+      173,
+      375
+    ],
+    "total_frames": 2357,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 390.33648681640625,
+          "wall_ms": 390.7123380340636
+        },
+        {
+          "stream_ms": 397.4811706542969,
+          "wall_ms": 397.7971428539604
+        },
+        {
+          "stream_ms": 403.4527893066406,
+          "wall_ms": 403.71035295538604
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 124.50978088378906,
+          "wall_ms": 126.03094195947051
+        },
+        {
+          "stream_ms": 123.18244171142578,
+          "wall_ms": 127.81311594881117
+        },
+        {
+          "stream_ms": 125.08429718017578,
+          "wall_ms": 125.28399284929037
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 121.544921875,
+          "wall_ms": 126.28841609694064
+        },
+        {
+          "stream_ms": 120.85236358642578,
+          "wall_ms": 121.07567605562508
+        },
+        {
+          "stream_ms": 124.77337646484375,
+          "wall_ms": 124.98019891791046
+        }
+      ]
+    },
+    "memory": {
+      "native": 122223104,
+      "padded": 122315264,
+      "triton": 122224128
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 256,
+    "lengths": [
+      62,
+      195,
+      109,
+      271,
+      334,
+      174,
+      49,
+      109,
+      94,
+      43,
+      149,
+      62,
+      133,
+      194,
+      142,
+      57
+    ],
+    "total_frames": 2177,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 399.81671142578125,
+          "wall_ms": 400.46114986762404
+        },
+        {
+          "stream_ms": 403.3526916503906,
+          "wall_ms": 403.8362158462405
+        },
+        {
+          "stream_ms": 411.56195068359375,
+          "wall_ms": 411.8204729165882
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 125.23982238769531,
+          "wall_ms": 125.81601995043457
+        },
+        {
+          "stream_ms": 127.4765396118164,
+          "wall_ms": 131.94719213061035
+        },
+        {
+          "stream_ms": 126.3254165649414,
+          "wall_ms": 130.2040892187506
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 123.10746002197266,
+          "wall_ms": 124.95065783150494
+        },
+        {
+          "stream_ms": 123.49797821044922,
+          "wall_ms": 123.91368416137993
+        },
+        {
+          "stream_ms": 123.36811828613281,
+          "wall_ms": 123.87458304874599
+        }
+      ]
+    },
+    "memory": {
+      "native": 120345088,
+      "padded": 120429568,
+      "triton": 120346112
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 272,
+    "lengths": [
+      50,
+      68,
+      54,
+      50,
+      136,
+      115,
+      61,
+      220,
+      40,
+      39,
+      101,
+      155,
+      370,
+      71,
+      66,
+      180
+    ],
+    "total_frames": 1776,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 408.3807067871094,
+          "wall_ms": 408.779522171244
+        },
+        {
+          "stream_ms": 407.41741943359375,
+          "wall_ms": 407.6839368790388
+        },
+        {
+          "stream_ms": 408.5431823730469,
+          "wall_ms": 408.90074404887855
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 125.96853637695312,
+          "wall_ms": 126.20843504555523
+        },
+        {
+          "stream_ms": 128.09193420410156,
+          "wall_ms": 128.32173402421176
+        },
+        {
+          "stream_ms": 127.3781967163086,
+          "wall_ms": 127.62905401177704
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 122.4019775390625,
+          "wall_ms": 122.90454003959894
+        },
+        {
+          "stream_ms": 122.83914184570312,
+          "wall_ms": 123.06885211728513
+        },
+        {
+          "stream_ms": 121.92604064941406,
+          "wall_ms": 125.70153782144189
+        }
+      ]
+    },
+    "memory": {
+      "native": 116158464,
+      "padded": 116240896,
+      "triton": 116158976
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 288,
+    "lengths": [
+      51,
+      151,
+      102,
+      74,
+      289,
+      139,
+      51,
+      114,
+      41,
+      126,
+      71,
+      246,
+      74,
+      139,
+      60,
+      148
+    ],
+    "total_frames": 1876,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 395.8099365234375,
+          "wall_ms": 396.1076110135764
+        },
+        {
+          "stream_ms": 400.292236328125,
+          "wall_ms": 400.73961415328085
+        },
+        {
+          "stream_ms": 400.7757263183594,
+          "wall_ms": 401.02814696729183
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 123.13707733154297,
+          "wall_ms": 126.81295303627849
+        },
+        {
+          "stream_ms": 123.2513427734375,
+          "wall_ms": 123.6503510735929
+        },
+        {
+          "stream_ms": 123.06527709960938,
+          "wall_ms": 126.68560189194977
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 121.1533432006836,
+          "wall_ms": 125.67824800498784
+        },
+        {
+          "stream_ms": 121.36000061035156,
+          "wall_ms": 121.53943115845323
+        },
+        {
+          "stream_ms": 120.74678039550781,
+          "wall_ms": 120.95341389067471
+        }
+      ]
+    },
+    "memory": {
+      "native": 117201920,
+      "padded": 117275136,
+      "triton": 117202432
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 304,
+    "lengths": [
+      176,
+      160,
+      69,
+      101,
+      60,
+      99,
+      150,
+      39,
+      272,
+      60,
+      108,
+      49,
+      65,
+      66,
+      65,
+      183
+    ],
+    "total_frames": 1722,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 394.470458984375,
+          "wall_ms": 395.0587569270283
+        },
+        {
+          "stream_ms": 396.62786865234375,
+          "wall_ms": 397.005703067407
+        },
+        {
+          "stream_ms": 398.73291015625,
+          "wall_ms": 399.2265129927546
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 121.79586029052734,
+          "wall_ms": 122.0519789494574
+        },
+        {
+          "stream_ms": 122.48343658447266,
+          "wall_ms": 122.69370793364942
+        },
+        {
+          "stream_ms": 123.16153717041016,
+          "wall_ms": 123.87786316685379
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 121.06346130371094,
+          "wall_ms": 126.45013793371618
+        },
+        {
+          "stream_ms": 120.99775695800781,
+          "wall_ms": 121.27281888388097
+        },
+        {
+          "stream_ms": 118.71700286865234,
+          "wall_ms": 119.1835799254477
+        }
+      ]
+    },
+    "memory": {
+      "native": 115593728,
+      "padded": 115661312,
+      "triton": 115594240
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 320,
+    "lengths": [
+      342,
+      102,
+      186,
+      170,
+      82,
+      93,
+      139,
+      281,
+      74,
+      72,
+      268,
+      84,
+      146,
+      253,
+      71,
+      51
+    ],
+    "total_frames": 2414,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 393.85888671875,
+          "wall_ms": 395.34491091035306
+        },
+        {
+          "stream_ms": 399.7004089355469,
+          "wall_ms": 400.02805390395224
+        },
+        {
+          "stream_ms": 399.6795654296875,
+          "wall_ms": 399.9527730047703
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 125.02860260009766,
+          "wall_ms": 125.2203518524766
+        },
+        {
+          "stream_ms": 123.36756134033203,
+          "wall_ms": 123.61788004636765
+        },
+        {
+          "stream_ms": 124.82140350341797,
+          "wall_ms": 125.05164882168174
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 121.4726791381836,
+          "wall_ms": 121.72607402317226
+        },
+        {
+          "stream_ms": 122.03292083740234,
+          "wall_ms": 122.3000418394804
+        },
+        {
+          "stream_ms": 121.38677978515625,
+          "wall_ms": 121.61377305164933
+        }
+      ]
+    },
+    "memory": {
+      "native": 122818560,
+      "padded": 122907136,
+      "triton": 122819584
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 16,
+    "offset": 336,
+    "lengths": [
+      332,
+      170,
+      50,
+      92,
+      271,
+      111,
+      56,
+      154,
+      148,
+      49,
+      68,
+      58,
+      161,
+      179,
+      60,
+      279
+    ],
+    "total_frames": 2238,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 402.04412841796875,
+          "wall_ms": 402.3008751682937
+        },
+        {
+          "stream_ms": 403.4218444824219,
+          "wall_ms": 403.66353280842304
+        },
+        {
+          "stream_ms": 404.93896484375,
+          "wall_ms": 405.2076539956033
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 126.32032012939453,
+          "wall_ms": 126.54292909428477
+        },
+        {
+          "stream_ms": 125.689697265625,
+          "wall_ms": 125.93237101100385
+        },
+        {
+          "stream_ms": 125.02037811279297,
+          "wall_ms": 125.75216894038022
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 123.62548065185547,
+          "wall_ms": 123.86247282847762
+        },
+        {
+          "stream_ms": 123.2243423461914,
+          "wall_ms": 123.46731801517308
+        },
+        {
+          "stream_ms": 122.89707946777344,
+          "wall_ms": 123.10808291658759
+        }
+      ]
+    },
+    "memory": {
+      "native": 120981504,
+      "padded": 121067008,
+      "triton": 120982528
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998211860657
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998211860657
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998211860657
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 0,
+    "lengths": [
+      162,
+      88
+    ],
+    "total_frames": 250,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 129.34530639648438,
+          "wall_ms": 129.6469010412693
+        },
+        {
+          "stream_ms": 131.4564208984375,
+          "wall_ms": 131.7029690835625
+        },
+        {
+          "stream_ms": 129.89561462402344,
+          "wall_ms": 130.24038006551564
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 120.24639892578125,
+          "wall_ms": 120.76577194966376
+        },
+        {
+          "stream_ms": 119.2038803100586,
+          "wall_ms": 119.63767698034644
+        },
+        {
+          "stream_ms": 119.52899932861328,
+          "wall_ms": 119.79337804950774
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 119.09088134765625,
+          "wall_ms": 119.32702199555933
+        },
+        {
+          "stream_ms": 118.77742004394531,
+          "wall_ms": 118.9796980470419
+        },
+        {
+          "stream_ms": 122.10489654541016,
+          "wall_ms": 122.30841210111976
+        }
+      ]
+    },
+    "memory": {
+      "native": 84546048,
+      "padded": 84553728,
+      "triton": 84546560
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 16,
+    "lengths": [
+      86,
+      63
+    ],
+    "total_frames": 149,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 132.1484832763672,
+          "wall_ms": 132.47594889253378
+        },
+        {
+          "stream_ms": 133.30857849121094,
+          "wall_ms": 133.62222514115274
+        },
+        {
+          "stream_ms": 132.32704162597656,
+          "wall_ms": 132.57384090684354
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 121.86502075195312,
+          "wall_ms": 122.16087989509106
+        },
+        {
+          "stream_ms": 122.95980072021484,
+          "wall_ms": 123.18995408713818
+        },
+        {
+          "stream_ms": 124.53251647949219,
+          "wall_ms": 124.88333787769079
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.98123931884766,
+          "wall_ms": 121.22822715900838
+        },
+        {
+          "stream_ms": 121.21742248535156,
+          "wall_ms": 121.45509105175734
+        },
+        {
+          "stream_ms": 120.20172119140625,
+          "wall_ms": 120.45965692959726
+        }
+      ]
+    },
+    "memory": {
+      "native": 83491840,
+      "padded": 83496960,
+      "triton": 83492352
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 32,
+    "lengths": [
+      167,
+      78
+    ],
+    "total_frames": 245,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 132.46583557128906,
+          "wall_ms": 132.72753288038075
+        },
+        {
+          "stream_ms": 132.39193725585938,
+          "wall_ms": 132.62256095185876
+        },
+        {
+          "stream_ms": 132.1509246826172,
+          "wall_ms": 132.44132907129824
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 121.19261932373047,
+          "wall_ms": 121.41989986412227
+        },
+        {
+          "stream_ms": 122.74507904052734,
+          "wall_ms": 122.94484116137028
+        },
+        {
+          "stream_ms": 123.06954193115234,
+          "wall_ms": 123.32685594446957
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.15471649169922,
+          "wall_ms": 120.39720616303384
+        },
+        {
+          "stream_ms": 120.82514190673828,
+          "wall_ms": 121.0602659266442
+        },
+        {
+          "stream_ms": 121.31951904296875,
+          "wall_ms": 121.5493818745017
+        }
+      ]
+    },
+    "memory": {
+      "native": 84493824,
+      "padded": 84501504,
+      "triton": 84494336
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 48,
+    "lengths": [
+      137,
+      54
+    ],
+    "total_frames": 191,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 134.2051239013672,
+          "wall_ms": 134.557138197124
+        },
+        {
+          "stream_ms": 133.10592651367188,
+          "wall_ms": 133.83519812487066
+        },
+        {
+          "stream_ms": 133.68174743652344,
+          "wall_ms": 133.9814900420606
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 123.15296173095703,
+          "wall_ms": 123.37153614498675
+        },
+        {
+          "stream_ms": 122.84693908691406,
+          "wall_ms": 123.05957195349038
+        },
+        {
+          "stream_ms": 123.70771789550781,
+          "wall_ms": 123.9705749321729
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 122.26702117919922,
+          "wall_ms": 122.48867494054139
+        },
+        {
+          "stream_ms": 122.11683654785156,
+          "wall_ms": 122.32947209849954
+        },
+        {
+          "stream_ms": 122.03491973876953,
+          "wall_ms": 122.36647307872772
+        }
+      ]
+    },
+    "memory": {
+      "native": 83930624,
+      "padded": 83937792,
+      "triton": 83931136
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 64,
+    "lengths": [
+      57,
+      251
+    ],
+    "total_frames": 308,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 133.05996704101562,
+          "wall_ms": 133.31741094589233
+        },
+        {
+          "stream_ms": 132.6551971435547,
+          "wall_ms": 132.8784148208797
+        },
+        {
+          "stream_ms": 133.81739807128906,
+          "wall_ms": 134.04650008305907
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 121.81520080566406,
+          "wall_ms": 122.03146889805794
+        },
+        {
+          "stream_ms": 122.49217987060547,
+          "wall_ms": 122.7280581369996
+        },
+        {
+          "stream_ms": 122.94995880126953,
+          "wall_ms": 123.18059406243265
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.447021484375,
+          "wall_ms": 120.99187495186925
+        },
+        {
+          "stream_ms": 120.91142272949219,
+          "wall_ms": 121.11214711330831
+        },
+        {
+          "stream_ms": 120.97663879394531,
+          "wall_ms": 121.24454812146723
+        }
+      ]
+    },
+    "memory": {
+      "native": 85151744,
+      "padded": 85161984,
+      "triton": 85152256
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 80,
+    "lengths": [
+      168,
+      228
+    ],
+    "total_frames": 396,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 133.3455810546875,
+          "wall_ms": 133.60407506115735
+        },
+        {
+          "stream_ms": 132.7174835205078,
+          "wall_ms": 132.95060605742037
+        },
+        {
+          "stream_ms": 133.1837158203125,
+          "wall_ms": 133.43885308131576
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 122.49992370605469,
+          "wall_ms": 122.73607798852026
+        },
+        {
+          "stream_ms": 121.66287994384766,
+          "wall_ms": 122.37775279209018
+        },
+        {
+          "stream_ms": 121.5094223022461,
+          "wall_ms": 121.73187383450568
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 121.42967987060547,
+          "wall_ms": 121.70398514717817
+        },
+        {
+          "stream_ms": 121.60859680175781,
+          "wall_ms": 121.86373583972454
+        },
+        {
+          "stream_ms": 121.15470123291016,
+          "wall_ms": 121.3979390449822
+        }
+      ]
+    },
+    "memory": {
+      "native": 86071296,
+      "padded": 86083072,
+      "triton": 86071808
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 96,
+    "lengths": [
+      62,
+      135
+    ],
+    "total_frames": 197,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 135.80271911621094,
+          "wall_ms": 136.06448797509074
+        },
+        {
+          "stream_ms": 134.59764099121094,
+          "wall_ms": 134.84951201826334
+        },
+        {
+          "stream_ms": 132.7990264892578,
+          "wall_ms": 133.0645780544728
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 122.42761993408203,
+          "wall_ms": 122.78777896426618
+        },
+        {
+          "stream_ms": 122.28121948242188,
+          "wall_ms": 122.4977751262486
+        },
+        {
+          "stream_ms": 121.78885650634766,
+          "wall_ms": 122.1518199890852
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.94677734375,
+          "wall_ms": 121.57547194510698
+        },
+        {
+          "stream_ms": 125.37561798095703,
+          "wall_ms": 125.61416695825756
+        },
+        {
+          "stream_ms": 121.56997680664062,
+          "wall_ms": 121.82270595803857
+        }
+      ]
+    },
+    "memory": {
+      "native": 83993088,
+      "padded": 84000256,
+      "triton": 83993600
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 112,
+    "lengths": [
+      108,
+      137
+    ],
+    "total_frames": 245,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 132.56797790527344,
+          "wall_ms": 132.8669551294297
+        },
+        {
+          "stream_ms": 130.56698608398438,
+          "wall_ms": 130.7888759765774
+        },
+        {
+          "stream_ms": 131.31817626953125,
+          "wall_ms": 132.70976301282644
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 121.7368392944336,
+          "wall_ms": 122.17478989623487
+        },
+        {
+          "stream_ms": 120.806396484375,
+          "wall_ms": 121.03076511994004
+        },
+        {
+          "stream_ms": 120.79972076416016,
+          "wall_ms": 121.08960608020425
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 119.95960235595703,
+          "wall_ms": 121.55157187953591
+        },
+        {
+          "stream_ms": 119.57772064208984,
+          "wall_ms": 119.79267792776227
+        },
+        {
+          "stream_ms": 119.65904235839844,
+          "wall_ms": 119.8652999009937
+        }
+      ]
+    },
+    "memory": {
+      "native": 84493824,
+      "padded": 84500992,
+      "triton": 84494336
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 128,
+    "lengths": [
+      148,
+      253
+    ],
+    "total_frames": 401,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 130.7291259765625,
+          "wall_ms": 131.30938401445746
+        },
+        {
+          "stream_ms": 132.67198181152344,
+          "wall_ms": 132.90664507076144
+        },
+        {
+          "stream_ms": 131.55076599121094,
+          "wall_ms": 131.78214989602566
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 119.94252014160156,
+          "wall_ms": 120.30779500491917
+        },
+        {
+          "stream_ms": 122.53607940673828,
+          "wall_ms": 122.83225916326046
+        },
+        {
+          "stream_ms": 120.688720703125,
+          "wall_ms": 120.89543300680816
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.04241943359375,
+          "wall_ms": 120.267165126279
+        },
+        {
+          "stream_ms": 121.47630310058594,
+          "wall_ms": 121.71835382468998
+        },
+        {
+          "stream_ms": 119.98429870605469,
+          "wall_ms": 120.1985739171505
+        }
+      ]
+    },
+    "memory": {
+      "native": 86123520,
+      "padded": 86135808,
+      "triton": 86124032
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 144,
+    "lengths": [
+      150,
+      191
+    ],
+    "total_frames": 341,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 130.29014587402344,
+          "wall_ms": 131.52990699745715
+        },
+        {
+          "stream_ms": 132.22650146484375,
+          "wall_ms": 132.69800296984613
+        },
+        {
+          "stream_ms": 131.21554565429688,
+          "wall_ms": 131.47630589082837
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 120.33191680908203,
+          "wall_ms": 121.60020298324525
+        },
+        {
+          "stream_ms": 122.2487564086914,
+          "wall_ms": 122.5014349911362
+        },
+        {
+          "stream_ms": 120.38957977294922,
+          "wall_ms": 120.84137299098074
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 119.55962371826172,
+          "wall_ms": 121.78556504659355
+        },
+        {
+          "stream_ms": 120.04241943359375,
+          "wall_ms": 120.34025508910418
+        },
+        {
+          "stream_ms": 120.34175872802734,
+          "wall_ms": 120.55529817007482
+        }
+      ]
+    },
+    "memory": {
+      "native": 85496320,
+      "padded": 85506560,
+      "triton": 85496832
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 160,
+    "lengths": [
+      55,
+      188
+    ],
+    "total_frames": 243,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 131.00001525878906,
+          "wall_ms": 131.2310630455613
+        },
+        {
+          "stream_ms": 129.76791381835938,
+          "wall_ms": 130.47243189066648
+        },
+        {
+          "stream_ms": 132.61766052246094,
+          "wall_ms": 132.83215486444533
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 119.6460189819336,
+          "wall_ms": 119.8544988874346
+        },
+        {
+          "stream_ms": 119.3408203125,
+          "wall_ms": 119.8785190936178
+        },
+        {
+          "stream_ms": 120.39945983886719,
+          "wall_ms": 120.61117985285819
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 118.36116027832031,
+          "wall_ms": 118.57353197410703
+        },
+        {
+          "stream_ms": 118.61234283447266,
+          "wall_ms": 118.83383500389755
+        },
+        {
+          "stream_ms": 123.11515808105469,
+          "wall_ms": 123.98348492570221
+        }
+      ]
+    },
+    "memory": {
+      "native": 84473344,
+      "padded": 84481024,
+      "triton": 84473856
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 176,
+    "lengths": [
+      140,
+      59
+    ],
+    "total_frames": 199,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 136.9562530517578,
+          "wall_ms": 137.2328638099134
+        },
+        {
+          "stream_ms": 132.7653350830078,
+          "wall_ms": 133.0055771395564
+        },
+        {
+          "stream_ms": 132.8377227783203,
+          "wall_ms": 133.0351671203971
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 123.4548568725586,
+          "wall_ms": 123.91979387030005
+        },
+        {
+          "stream_ms": 122.33776092529297,
+          "wall_ms": 122.80940916389227
+        },
+        {
+          "stream_ms": 122.72969818115234,
+          "wall_ms": 122.93847999535501
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 121.58952331542969,
+          "wall_ms": 121.82687595486641
+        },
+        {
+          "stream_ms": 122.83196258544922,
+          "wall_ms": 123.70702088810503
+        },
+        {
+          "stream_ms": 121.88433837890625,
+          "wall_ms": 122.07608902826905
+        }
+      ]
+    },
+    "memory": {
+      "native": 84014592,
+      "padded": 84021760,
+      "triton": 84015104
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 192,
+    "lengths": [
+      290,
+      69
+    ],
+    "total_frames": 359,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 132.4278564453125,
+          "wall_ms": 132.6757820788771
+        },
+        {
+          "stream_ms": 135.02398681640625,
+          "wall_ms": 135.2605470456183
+        },
+        {
+          "stream_ms": 133.7057342529297,
+          "wall_ms": 134.3636850360781
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 122.00296020507812,
+          "wall_ms": 122.30708193965256
+        },
+        {
+          "stream_ms": 122.65032196044922,
+          "wall_ms": 122.85862886346877
+        },
+        {
+          "stream_ms": 122.66246032714844,
+          "wall_ms": 123.28316597267985
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.52644348144531,
+          "wall_ms": 121.86620594002306
+        },
+        {
+          "stream_ms": 122.44539642333984,
+          "wall_ms": 122.69532796926796
+        },
+        {
+          "stream_ms": 121.97921752929688,
+          "wall_ms": 122.65353719703853
+        }
+      ]
+    },
+    "memory": {
+      "native": 85684736,
+      "padded": 85697024,
+      "triton": 85685248
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 208,
+    "lengths": [
+      102,
+      125
+    ],
+    "total_frames": 227,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 133.46580505371094,
+          "wall_ms": 137.19488307833672
+        },
+        {
+          "stream_ms": 132.1908416748047,
+          "wall_ms": 133.06928798556328
+        },
+        {
+          "stream_ms": 131.90980529785156,
+          "wall_ms": 133.93172901123762
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 125.17520141601562,
+          "wall_ms": 128.08450986631215
+        },
+        {
+          "stream_ms": 123.14166259765625,
+          "wall_ms": 127.73798499256372
+        },
+        {
+          "stream_ms": 124.07975769042969,
+          "wall_ms": 126.40927801840007
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 121.9743423461914,
+          "wall_ms": 123.97725507616997
+        },
+        {
+          "stream_ms": 121.33650207519531,
+          "wall_ms": 123.0131818447262
+        },
+        {
+          "stream_ms": 122.44522094726562,
+          "wall_ms": 122.83263891004026
+        }
+      ]
+    },
+    "memory": {
+      "native": 84306432,
+      "padded": 84313088,
+      "triton": 84306944
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 224,
+    "lengths": [
+      62,
+      214
+    ],
+    "total_frames": 276,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 136.5205841064453,
+          "wall_ms": 137.92262296192348
+        },
+        {
+          "stream_ms": 135.27020263671875,
+          "wall_ms": 135.49501006491482
+        },
+        {
+          "stream_ms": 136.0453338623047,
+          "wall_ms": 136.4699429832399
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 125.0225830078125,
+          "wall_ms": 125.76426891610026
+        },
+        {
+          "stream_ms": 124.01592254638672,
+          "wall_ms": 124.31666906923056
+        },
+        {
+          "stream_ms": 131.72967529296875,
+          "wall_ms": 132.03799398615956
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 122.97847747802734,
+          "wall_ms": 125.8543599396944
+        },
+        {
+          "stream_ms": 123.70987701416016,
+          "wall_ms": 123.96217486821115
+        },
+        {
+          "stream_ms": 123.23944091796875,
+          "wall_ms": 123.45615797676146
+        }
+      ]
+    },
+    "memory": {
+      "native": 84817920,
+      "padded": 84827136,
+      "triton": 84818432
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 240,
+    "lengths": [
+      64,
+      81
+    ],
+    "total_frames": 145,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 132.3972930908203,
+          "wall_ms": 136.32055115886033
+        },
+        {
+          "stream_ms": 134.52105712890625,
+          "wall_ms": 139.13694000802934
+        },
+        {
+          "stream_ms": 134.5567626953125,
+          "wall_ms": 134.77047998458147
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 122.48681640625,
+          "wall_ms": 122.71907716058195
+        },
+        {
+          "stream_ms": 124.81532287597656,
+          "wall_ms": 125.06815907545388
+        },
+        {
+          "stream_ms": 123.36292266845703,
+          "wall_ms": 123.85864299722016
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 122.25615692138672,
+          "wall_ms": 122.49018484726548
+        },
+        {
+          "stream_ms": 123.33287811279297,
+          "wall_ms": 127.87194806151092
+        },
+        {
+          "stream_ms": 122.49475860595703,
+          "wall_ms": 122.82284907996655
+        }
+      ]
+    },
+    "memory": {
+      "native": 83450880,
+      "padded": 83456000,
+      "triton": 83451392
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 256,
+    "lengths": [
+      62,
+      195
+    ],
+    "total_frames": 257,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 133.79481506347656,
+          "wall_ms": 134.06216097064316
+        },
+        {
+          "stream_ms": 134.99708557128906,
+          "wall_ms": 135.3876788634807
+        },
+        {
+          "stream_ms": 135.31161499023438,
+          "wall_ms": 135.5854319408536
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 122.17584228515625,
+          "wall_ms": 122.48848518356681
+        },
+        {
+          "stream_ms": 124.23876190185547,
+          "wall_ms": 127.86458688788116
+        },
+        {
+          "stream_ms": 123.8276596069336,
+          "wall_ms": 124.78163512423635
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 122.81004333496094,
+          "wall_ms": 123.90036298893392
+        },
+        {
+          "stream_ms": 121.77973937988281,
+          "wall_ms": 122.006457997486
+        },
+        {
+          "stream_ms": 121.64682006835938,
+          "wall_ms": 122.01721803285182
+        }
+      ]
+    },
+    "memory": {
+      "native": 84620288,
+      "padded": 84629504,
+      "triton": 84620800
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 272,
+    "lengths": [
+      50,
+      68
+    ],
+    "total_frames": 118,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 132.27896118164062,
+          "wall_ms": 132.68522289581597
+        },
+        {
+          "stream_ms": 131.73663330078125,
+          "wall_ms": 131.9677431602031
+        },
+        {
+          "stream_ms": 132.50909423828125,
+          "wall_ms": 133.49362392909825
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 120.62803649902344,
+          "wall_ms": 120.83216197788715
+        },
+        {
+          "stream_ms": 122.11737823486328,
+          "wall_ms": 122.54176498390734
+        },
+        {
+          "stream_ms": 121.29635620117188,
+          "wall_ms": 121.52204103767872
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 119.39848327636719,
+          "wall_ms": 119.68822707422078
+        },
+        {
+          "stream_ms": 119.60652160644531,
+          "wall_ms": 119.85532892867923
+        },
+        {
+          "stream_ms": 122.33155822753906,
+          "wall_ms": 122.833858942613
+        }
+      ]
+    },
+    "memory": {
+      "native": 83168768,
+      "padded": 83172864,
+      "triton": 83169280
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.000000238418579
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.000000238418579
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.000000238418579
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 288,
+    "lengths": [
+      51,
+      151
+    ],
+    "total_frames": 202,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 131.5672149658203,
+          "wall_ms": 133.64321505650878
+        },
+        {
+          "stream_ms": 131.5328826904297,
+          "wall_ms": 131.73829996958375
+        },
+        {
+          "stream_ms": 133.8561248779297,
+          "wall_ms": 134.0908429119736
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 122.29171752929688,
+          "wall_ms": 124.41879184916615
+        },
+        {
+          "stream_ms": 121.18331909179688,
+          "wall_ms": 123.15005413256586
+        },
+        {
+          "stream_ms": 121.37592315673828,
+          "wall_ms": 121.57818302512169
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 119.61734008789062,
+          "wall_ms": 122.42567422799766
+        },
+        {
+          "stream_ms": 119.92854309082031,
+          "wall_ms": 122.72967910394073
+        },
+        {
+          "stream_ms": 122.90975952148438,
+          "wall_ms": 123.25165490619838
+        }
+      ]
+    },
+    "memory": {
+      "native": 84045312,
+      "padded": 84052480,
+      "triton": 84045824
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 304,
+    "lengths": [
+      176,
+      160
+    ],
+    "total_frames": 336,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 134.45216369628906,
+          "wall_ms": 134.75013198330998
+        },
+        {
+          "stream_ms": 134.54867553710938,
+          "wall_ms": 135.00778493471444
+        },
+        {
+          "stream_ms": 136.52847290039062,
+          "wall_ms": 136.7237288504839
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 122.88265991210938,
+          "wall_ms": 123.22862516157329
+        },
+        {
+          "stream_ms": 122.97540283203125,
+          "wall_ms": 123.62473993562162
+        },
+        {
+          "stream_ms": 124.72074127197266,
+          "wall_ms": 124.92307811044157
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 122.84052276611328,
+          "wall_ms": 123.07627289555967
+        },
+        {
+          "stream_ms": 122.16433715820312,
+          "wall_ms": 122.52466497011483
+        },
+        {
+          "stream_ms": 121.86042022705078,
+          "wall_ms": 122.06158880144358
+        }
+      ]
+    },
+    "memory": {
+      "native": 85445120,
+      "padded": 85454848,
+      "triton": 85445632
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 320,
+    "lengths": [
+      342,
+      102
+    ],
+    "total_frames": 444,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 130.4912872314453,
+          "wall_ms": 130.87927899323404
+        },
+        {
+          "stream_ms": 130.99021911621094,
+          "wall_ms": 131.295865168795
+        },
+        {
+          "stream_ms": 135.5010986328125,
+          "wall_ms": 135.71781385689974
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 119.18595886230469,
+          "wall_ms": 119.43204305134714
+        },
+        {
+          "stream_ms": 119.60547637939453,
+          "wall_ms": 119.83151896856725
+        },
+        {
+          "stream_ms": 120.42272186279297,
+          "wall_ms": 121.94119696505368
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 118.84268188476562,
+          "wall_ms": 119.3808929529041
+        },
+        {
+          "stream_ms": 118.56069946289062,
+          "wall_ms": 118.83133510127664
+        },
+        {
+          "stream_ms": 120.13141632080078,
+          "wall_ms": 120.40606699883938
+        }
+      ]
+    },
+    "memory": {
+      "native": 86572032,
+      "padded": 86585856,
+      "triton": 86572544
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 336,
+    "lengths": [
+      332,
+      170
+    ],
+    "total_frames": 502,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 130.11480712890625,
+          "wall_ms": 130.46684302389622
+        },
+        {
+          "stream_ms": 132.0785675048828,
+          "wall_ms": 132.97705678269267
+        },
+        {
+          "stream_ms": 132.45050048828125,
+          "wall_ms": 132.84506602212787
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 120.94418334960938,
+          "wall_ms": 124.49687207117677
+        },
+        {
+          "stream_ms": 121.92902374267578,
+          "wall_ms": 122.19860102050006
+        },
+        {
+          "stream_ms": 120.46658325195312,
+          "wall_ms": 122.426524059847
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 121.18890380859375,
+          "wall_ms": 122.90060007944703
+        },
+        {
+          "stream_ms": 120.85975646972656,
+          "wall_ms": 122.54171608947217
+        },
+        {
+          "stream_ms": 120.59248352050781,
+          "wall_ms": 122.62942711822689
+        }
+      ]
+    },
+    "memory": {
+      "native": 87177728,
+      "padded": 87192576,
+      "triton": 87178240
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999998807907104
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 0,
+    "lengths": [
+      162
+    ],
+    "total_frames": 162,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 112.17241668701172,
+          "wall_ms": 112.5499599147588
+        },
+        {
+          "stream_ms": 110.7924575805664,
+          "wall_ms": 111.00737890228629
+        },
+        {
+          "stream_ms": 110.94145965576172,
+          "wall_ms": 115.29171699658036
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 112.57763671875,
+          "wall_ms": 113.04739606566727
+        },
+        {
+          "stream_ms": 112.51155853271484,
+          "wall_ms": 112.73019178770483
+        },
+        {
+          "stream_ms": 111.67716217041016,
+          "wall_ms": 111.90422112122178
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 119.78975677490234,
+          "wall_ms": 124.32627007365227
+        },
+        {
+          "stream_ms": 119.02471923828125,
+          "wall_ms": 119.34131197631359
+        },
+        {
+          "stream_ms": 119.09397888183594,
+          "wall_ms": 119.88936993293464
+        }
+      ]
+    },
+    "memory": {
+      "native": 82507776,
+      "padded": 82507776,
+      "triton": 82508288
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 16,
+    "lengths": [
+      86
+    ],
+    "total_frames": 86,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 112.31944274902344,
+          "wall_ms": 113.99477999657393
+        },
+        {
+          "stream_ms": 111.31233978271484,
+          "wall_ms": 111.68638779781759
+        },
+        {
+          "stream_ms": 113.76228332519531,
+          "wall_ms": 114.79313997551799
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 111.48854064941406,
+          "wall_ms": 111.84361996129155
+        },
+        {
+          "stream_ms": 113.3139419555664,
+          "wall_ms": 113.67610516026616
+        },
+        {
+          "stream_ms": 114.11900329589844,
+          "wall_ms": 114.3768448382616
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 119.19232177734375,
+          "wall_ms": 119.40795299597085
+        },
+        {
+          "stream_ms": 120.5378189086914,
+          "wall_ms": 120.79432210884988
+        },
+        {
+          "stream_ms": 120.23751831054688,
+          "wall_ms": 120.53513899445534
+        }
+      ]
+    },
+    "memory": {
+      "native": 81714688,
+      "padded": 81714688,
+      "triton": 81715200
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 32,
+    "lengths": [
+      167
+    ],
+    "total_frames": 167,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 111.9423599243164,
+          "wall_ms": 112.29964718222618
+        },
+        {
+          "stream_ms": 111.08360290527344,
+          "wall_ms": 111.35477293282747
+        },
+        {
+          "stream_ms": 111.41686248779297,
+          "wall_ms": 113.29161981120706
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 112.86962127685547,
+          "wall_ms": 116.11366807483137
+        },
+        {
+          "stream_ms": 113.65831756591797,
+          "wall_ms": 113.90174785628915
+        },
+        {
+          "stream_ms": 112.58100128173828,
+          "wall_ms": 113.11936820857227
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 123.13507843017578,
+          "wall_ms": 127.4478028062731
+        },
+        {
+          "stream_ms": 120.5153579711914,
+          "wall_ms": 120.73010113090277
+        },
+        {
+          "stream_ms": 120.18409729003906,
+          "wall_ms": 120.49477803520858
+        }
+      ]
+    },
+    "memory": {
+      "native": 82560000,
+      "padded": 82560000,
+      "triton": 82560512
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 48,
+    "lengths": [
+      137
+    ],
+    "total_frames": 137,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 113.24365997314453,
+          "wall_ms": 118.12010616995394
+        },
+        {
+          "stream_ms": 113.5474624633789,
+          "wall_ms": 113.88331814669073
+        },
+        {
+          "stream_ms": 113.38780212402344,
+          "wall_ms": 113.71317598968744
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 114.63580322265625,
+          "wall_ms": 115.11002387851477
+        },
+        {
+          "stream_ms": 113.31944274902344,
+          "wall_ms": 113.5076628997922
+        },
+        {
+          "stream_ms": 114.19930267333984,
+          "wall_ms": 114.60538790561259
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 122.04351806640625,
+          "wall_ms": 124.56134287640452
+        },
+        {
+          "stream_ms": 121.75437927246094,
+          "wall_ms": 122.3721329588443
+        },
+        {
+          "stream_ms": 121.82150268554688,
+          "wall_ms": 124.0813760086894
+        }
+      ]
+    },
+    "memory": {
+      "native": 82246656,
+      "padded": 82246656,
+      "triton": 82247168
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 64,
+    "lengths": [
+      57
+    ],
+    "total_frames": 57,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 113.90567779541016,
+          "wall_ms": 114.8873909842223
+        },
+        {
+          "stream_ms": 113.0521011352539,
+          "wall_ms": 113.90420817770064
+        },
+        {
+          "stream_ms": 113.09200286865234,
+          "wall_ms": 117.53236805088818
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 114.28697967529297,
+          "wall_ms": 114.68911892734468
+        },
+        {
+          "stream_ms": 114.10910034179688,
+          "wall_ms": 114.30344404652715
+        },
+        {
+          "stream_ms": 113.56900024414062,
+          "wall_ms": 113.75787598080933
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 122.2630386352539,
+          "wall_ms": 122.58526589721441
+        },
+        {
+          "stream_ms": 121.72692108154297,
+          "wall_ms": 122.10997007787228
+        },
+        {
+          "stream_ms": 122.10516357421875,
+          "wall_ms": 122.3354630637914
+        }
+      ]
+    },
+    "memory": {
+      "native": 81411072,
+      "padded": 81411072,
+      "triton": 81411584
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 80,
+    "lengths": [
+      168
+    ],
+    "total_frames": 168,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 111.88432312011719,
+          "wall_ms": 114.22181292437017
+        },
+        {
+          "stream_ms": 112.078857421875,
+          "wall_ms": 112.53936006687582
+        },
+        {
+          "stream_ms": 112.38838195800781,
+          "wall_ms": 112.57705115713179
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 112.56088256835938,
+          "wall_ms": 113.01255598664284
+        },
+        {
+          "stream_ms": 113.34703826904297,
+          "wall_ms": 114.1458519268781
+        },
+        {
+          "stream_ms": 113.58766174316406,
+          "wall_ms": 113.99461911059916
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.09100341796875,
+          "wall_ms": 120.278085116297
+        },
+        {
+          "stream_ms": 121.05280303955078,
+          "wall_ms": 121.27247801981866
+        },
+        {
+          "stream_ms": 120.49430084228516,
+          "wall_ms": 120.68485002964735
+        }
+      ]
+    },
+    "memory": {
+      "native": 82570240,
+      "padded": 82570240,
+      "triton": 82570752
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 96,
+    "lengths": [
+      62
+    ],
+    "total_frames": 62,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 113.42183685302734,
+          "wall_ms": 117.39650601521134
+        },
+        {
+          "stream_ms": 111.56242370605469,
+          "wall_ms": 111.85425985604525
+        },
+        {
+          "stream_ms": 113.38146209716797,
+          "wall_ms": 113.64575405605137
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 113.6013412475586,
+          "wall_ms": 117.43341595865786
+        },
+        {
+          "stream_ms": 113.70945739746094,
+          "wall_ms": 114.45791507139802
+        },
+        {
+          "stream_ms": 111.84970092773438,
+          "wall_ms": 116.40432197600603
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 121.13448333740234,
+          "wall_ms": 124.26199880428612
+        },
+        {
+          "stream_ms": 120.41915893554688,
+          "wall_ms": 120.82369299605489
+        },
+        {
+          "stream_ms": 121.05882263183594,
+          "wall_ms": 122.09521001204848
+        }
+      ]
+    },
+    "memory": {
+      "native": 81463808,
+      "padded": 81463808,
+      "triton": 81464320
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 112,
+    "lengths": [
+      108
+    ],
+    "total_frames": 108,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 112.91841888427734,
+          "wall_ms": 113.43137081712484
+        },
+        {
+          "stream_ms": 114.39080047607422,
+          "wall_ms": 114.60953811183572
+        },
+        {
+          "stream_ms": 111.87032318115234,
+          "wall_ms": 116.71915696933866
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 113.17839813232422,
+          "wall_ms": 113.44236205331981
+        },
+        {
+          "stream_ms": 113.18572235107422,
+          "wall_ms": 114.87908102571964
+        },
+        {
+          "stream_ms": 113.6992416381836,
+          "wall_ms": 114.23814203590155
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.29064178466797,
+          "wall_ms": 120.76403200626373
+        },
+        {
+          "stream_ms": 121.40836334228516,
+          "wall_ms": 123.85664391331375
+        },
+        {
+          "stream_ms": 120.98042297363281,
+          "wall_ms": 121.19268695823848
+        }
+      ]
+    },
+    "memory": {
+      "native": 81944064,
+      "padded": 81944064,
+      "triton": 81944576
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 128,
+    "lengths": [
+      148
+    ],
+    "total_frames": 148,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 108.1742172241211,
+          "wall_ms": 112.16946505010128
+        },
+        {
+          "stream_ms": 107.75714111328125,
+          "wall_ms": 108.11408888548613
+        },
+        {
+          "stream_ms": 111.89537811279297,
+          "wall_ms": 112.51057987101376
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 108.11261749267578,
+          "wall_ms": 108.33811317570508
+        },
+        {
+          "stream_ms": 108.02767944335938,
+          "wall_ms": 108.23167115449905
+        },
+        {
+          "stream_ms": 112.6628189086914,
+          "wall_ms": 112.95470502227545
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 115.33911895751953,
+          "wall_ms": 119.41814399324358
+        },
+        {
+          "stream_ms": 116.71475982666016,
+          "wall_ms": 119.65343588963151
+        },
+        {
+          "stream_ms": 123.25927734375,
+          "wall_ms": 123.66782105527818
+        }
+      ]
+    },
+    "memory": {
+      "native": 82361344,
+      "padded": 82361344,
+      "triton": 82361856
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 144,
+    "lengths": [
+      150
+    ],
+    "total_frames": 150,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 113.08016204833984,
+          "wall_ms": 113.44790202565491
+        },
+        {
+          "stream_ms": 111.40873718261719,
+          "wall_ms": 111.8505010381341
+        },
+        {
+          "stream_ms": 111.45314025878906,
+          "wall_ms": 111.6871580015868
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 112.90339660644531,
+          "wall_ms": 113.29042888246477
+        },
+        {
+          "stream_ms": 112.80680084228516,
+          "wall_ms": 115.707732969895
+        },
+        {
+          "stream_ms": 112.34368133544922,
+          "wall_ms": 112.54365998320282
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 119.58448028564453,
+          "wall_ms": 120.0498219113797
+        },
+        {
+          "stream_ms": 119.71772003173828,
+          "wall_ms": 123.1690940912813
+        },
+        {
+          "stream_ms": 119.6712417602539,
+          "wall_ms": 120.8285519387573
+        }
+      ]
+    },
+    "memory": {
+      "native": 82382848,
+      "padded": 82382848,
+      "triton": 82383360
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 160,
+    "lengths": [
+      55
+    ],
+    "total_frames": 55,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 108.67729949951172,
+          "wall_ms": 109.02886185795069
+        },
+        {
+          "stream_ms": 108.35449981689453,
+          "wall_ms": 113.56848408468068
+        },
+        {
+          "stream_ms": 108.75701904296875,
+          "wall_ms": 109.16358418762684
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 109.90234375,
+          "wall_ms": 114.26109308376908
+        },
+        {
+          "stream_ms": 111.14923858642578,
+          "wall_ms": 114.00486901402473
+        },
+        {
+          "stream_ms": 109.22329711914062,
+          "wall_ms": 113.28662000596523
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 117.83808135986328,
+          "wall_ms": 118.10146598145366
+        },
+        {
+          "stream_ms": 117.38578033447266,
+          "wall_ms": 117.57595790550113
+        },
+        {
+          "stream_ms": 117.20597839355469,
+          "wall_ms": 117.46910703368485
+        }
+      ]
+    },
+    "memory": {
+      "native": 81390592,
+      "padded": 81390592,
+      "triton": 81391104
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 176,
+    "lengths": [
+      140
+    ],
+    "total_frames": 140,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 110.76254272460938,
+          "wall_ms": 114.79684989899397
+        },
+        {
+          "stream_ms": 109.86843872070312,
+          "wall_ms": 110.05111620761454
+        },
+        {
+          "stream_ms": 110.24479675292969,
+          "wall_ms": 112.45074891485274
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 111.246337890625,
+          "wall_ms": 115.61633204109967
+        },
+        {
+          "stream_ms": 111.27793884277344,
+          "wall_ms": 111.47858505137265
+        },
+        {
+          "stream_ms": 111.0118637084961,
+          "wall_ms": 111.83495982550085
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 118.71595764160156,
+          "wall_ms": 118.97267703898251
+        },
+        {
+          "stream_ms": 118.77607727050781,
+          "wall_ms": 118.96989704109728
+        },
+        {
+          "stream_ms": 118.79936218261719,
+          "wall_ms": 123.4820478130132
+        }
+      ]
+    },
+    "memory": {
+      "native": 82278400,
+      "padded": 82278400,
+      "triton": 82278912
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 192,
+    "lengths": [
+      290
+    ],
+    "total_frames": 290,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 112.21388244628906,
+          "wall_ms": 112.84047295339406
+        },
+        {
+          "stream_ms": 112.24922180175781,
+          "wall_ms": 112.5325399916619
+        },
+        {
+          "stream_ms": 109.55136108398438,
+          "wall_ms": 109.75988209247589
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 112.44550323486328,
+          "wall_ms": 116.84844898991287
+        },
+        {
+          "stream_ms": 113.01773834228516,
+          "wall_ms": 117.68348910845816
+        },
+        {
+          "stream_ms": 110.9020004272461,
+          "wall_ms": 111.64553696289659
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.59609985351562,
+          "wall_ms": 120.88293302804232
+        },
+        {
+          "stream_ms": 120.73899841308594,
+          "wall_ms": 125.05590985529125
+        },
+        {
+          "stream_ms": 120.27581787109375,
+          "wall_ms": 122.05988890491426
+        }
+      ]
+    },
+    "memory": {
+      "native": 83844096,
+      "padded": 83844096,
+      "triton": 83844608
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 208,
+    "lengths": [
+      102
+    ],
+    "total_frames": 102,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 111.33358001708984,
+          "wall_ms": 111.62672704085708
+        },
+        {
+          "stream_ms": 111.13687896728516,
+          "wall_ms": 112.03973297961056
+        },
+        {
+          "stream_ms": 110.69438171386719,
+          "wall_ms": 111.99326300993562
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 112.81632232666016,
+          "wall_ms": 113.32818097434938
+        },
+        {
+          "stream_ms": 111.75102233886719,
+          "wall_ms": 111.95877217687666
+        },
+        {
+          "stream_ms": 113.07196044921875,
+          "wall_ms": 113.36394003592432
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 119.17437744140625,
+          "wall_ms": 119.37980190850794
+        },
+        {
+          "stream_ms": 119.541259765625,
+          "wall_ms": 119.71586686559021
+        },
+        {
+          "stream_ms": 117.74275970458984,
+          "wall_ms": 118.10238496400416
+        }
+      ]
+    },
+    "memory": {
+      "native": 81881600,
+      "padded": 81881600,
+      "triton": 81882112
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 224,
+    "lengths": [
+      62
+    ],
+    "total_frames": 62,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 113.65583801269531,
+          "wall_ms": 113.90805896371603
+        },
+        {
+          "stream_ms": 116.56025695800781,
+          "wall_ms": 116.78878706879914
+        },
+        {
+          "stream_ms": 114.42986297607422,
+          "wall_ms": 119.04606805182993
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 114.07363891601562,
+          "wall_ms": 114.35323394834995
+        },
+        {
+          "stream_ms": 113.66609954833984,
+          "wall_ms": 117.81885102391243
+        },
+        {
+          "stream_ms": 114.02902221679688,
+          "wall_ms": 114.25215285271406
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.7182388305664,
+          "wall_ms": 120.97305501811206
+        },
+        {
+          "stream_ms": 128.39016723632812,
+          "wall_ms": 128.73292015865445
+        },
+        {
+          "stream_ms": 123.51492309570312,
+          "wall_ms": 128.40922502800822
+        }
+      ]
+    },
+    "memory": {
+      "native": 81463808,
+      "padded": 81463808,
+      "triton": 81464320
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 240,
+    "lengths": [
+      64
+    ],
+    "total_frames": 64,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 112.9575424194336,
+          "wall_ms": 113.72596607543528
+        },
+        {
+          "stream_ms": 111.32794189453125,
+          "wall_ms": 111.67660797946155
+        },
+        {
+          "stream_ms": 111.07595825195312,
+          "wall_ms": 114.80663088150322
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 111.79673767089844,
+          "wall_ms": 112.04472300596535
+        },
+        {
+          "stream_ms": 112.41221618652344,
+          "wall_ms": 113.15143806859851
+        },
+        {
+          "stream_ms": 112.1606216430664,
+          "wall_ms": 112.84491396509111
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 119.82151794433594,
+          "wall_ms": 120.40362693369389
+        },
+        {
+          "stream_ms": 121.21221923828125,
+          "wall_ms": 121.48200091905892
+        },
+        {
+          "stream_ms": 119.8185806274414,
+          "wall_ms": 120.0056909583509
+        }
+      ]
+    },
+    "memory": {
+      "native": 81485312,
+      "padded": 81485312,
+      "triton": 81485824
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 256,
+    "lengths": [
+      62
+    ],
+    "total_frames": 62,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 111.98622131347656,
+          "wall_ms": 112.85490402951837
+        },
+        {
+          "stream_ms": 112.09903717041016,
+          "wall_ms": 112.62563010677695
+        },
+        {
+          "stream_ms": 112.15734100341797,
+          "wall_ms": 113.87888807803392
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 112.85659790039062,
+          "wall_ms": 115.3424980584532
+        },
+        {
+          "stream_ms": 113.21288299560547,
+          "wall_ms": 113.71467495337129
+        },
+        {
+          "stream_ms": 112.79566192626953,
+          "wall_ms": 116.12776783294976
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.56168365478516,
+          "wall_ms": 121.24241818673909
+        },
+        {
+          "stream_ms": 120.68003845214844,
+          "wall_ms": 124.79686690494418
+        },
+        {
+          "stream_ms": 120.4529800415039,
+          "wall_ms": 120.63992000184953
+        }
+      ]
+    },
+    "memory": {
+      "native": 81463808,
+      "padded": 81463808,
+      "triton": 81464320
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 272,
+    "lengths": [
+      50
+    ],
+    "total_frames": 50,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 114.27770233154297,
+          "wall_ms": 114.68579922802746
+        },
+        {
+          "stream_ms": 110.48735809326172,
+          "wall_ms": 110.69493391551077
+        },
+        {
+          "stream_ms": 110.20950317382812,
+          "wall_ms": 110.42696097865701
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 111.22361755371094,
+          "wall_ms": 111.53780715540051
+        },
+        {
+          "stream_ms": 111.29695892333984,
+          "wall_ms": 111.51255597360432
+        },
+        {
+          "stream_ms": 111.24078369140625,
+          "wall_ms": 111.74174910411239
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 118.70353698730469,
+          "wall_ms": 118.95770695991814
+        },
+        {
+          "stream_ms": 119.64610290527344,
+          "wall_ms": 119.89001999609172
+        },
+        {
+          "stream_ms": 118.75044250488281,
+          "wall_ms": 119.01667807251215
+        }
+      ]
+    },
+    "memory": {
+      "native": 81338368,
+      "padded": 81338368,
+      "triton": 81338880
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0000001192092896
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 288,
+    "lengths": [
+      51
+    ],
+    "total_frames": 51,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 112.133056640625,
+          "wall_ms": 113.58714406378567
+        },
+        {
+          "stream_ms": 110.97605895996094,
+          "wall_ms": 113.01688593812287
+        },
+        {
+          "stream_ms": 111.30500030517578,
+          "wall_ms": 115.76392408460379
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 112.31729888916016,
+          "wall_ms": 116.53010407462716
+        },
+        {
+          "stream_ms": 112.2487564086914,
+          "wall_ms": 112.4584088101983
+        },
+        {
+          "stream_ms": 112.63481903076172,
+          "wall_ms": 113.00664604641497
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.22540283203125,
+          "wall_ms": 120.5137581564486
+        },
+        {
+          "stream_ms": 119.7557373046875,
+          "wall_ms": 119.94512006640434
+        },
+        {
+          "stream_ms": 120.3116226196289,
+          "wall_ms": 120.51926902495325
+        }
+      ]
+    },
+    "memory": {
+      "native": 81348608,
+      "padded": 81348608,
+      "triton": 81349120
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 304,
+    "lengths": [
+      176
+    ],
+    "total_frames": 176,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 111.824462890625,
+          "wall_ms": 112.46982915326953
+        },
+        {
+          "stream_ms": 110.28018188476562,
+          "wall_ms": 110.48094206489623
+        },
+        {
+          "stream_ms": 109.75462341308594,
+          "wall_ms": 110.26644892990589
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 112.47467803955078,
+          "wall_ms": 114.32246398180723
+        },
+        {
+          "stream_ms": 112.64662170410156,
+          "wall_ms": 113.00509585998952
+        },
+        {
+          "stream_ms": 112.36669921875,
+          "wall_ms": 112.82684397883713
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.21668243408203,
+          "wall_ms": 120.53534900769591
+        },
+        {
+          "stream_ms": 120.68663787841797,
+          "wall_ms": 121.26856809481978
+        },
+        {
+          "stream_ms": 119.70391845703125,
+          "wall_ms": 121.80809490382671
+        }
+      ]
+    },
+    "memory": {
+      "native": 82654208,
+      "padded": 82654208,
+      "triton": 82654720
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 320,
+    "lengths": [
+      342
+    ],
+    "total_frames": 342,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 112.5234375,
+          "wall_ms": 116.2160998210311
+        },
+        {
+          "stream_ms": 114.91221618652344,
+          "wall_ms": 119.5548449177295
+        },
+        {
+          "stream_ms": 112.70970153808594,
+          "wall_ms": 113.81236696615815
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 112.81141662597656,
+          "wall_ms": 113.76696592196822
+        },
+        {
+          "stream_ms": 112.29931640625,
+          "wall_ms": 112.50481894239783
+        },
+        {
+          "stream_ms": 115.47926330566406,
+          "wall_ms": 115.71539309807122
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 120.62439727783203,
+          "wall_ms": 125.05318992771208
+        },
+        {
+          "stream_ms": 123.42839813232422,
+          "wall_ms": 127.42651184089482
+        },
+        {
+          "stream_ms": 122.38844299316406,
+          "wall_ms": 122.60278593748808
+        }
+      ]
+    },
+    "memory": {
+      "native": 84387328,
+      "padded": 84387328,
+      "triton": 84387840
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 336,
+    "lengths": [
+      332
+    ],
+    "total_frames": 332,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 112.23986053466797,
+          "wall_ms": 115.08853500708938
+        },
+        {
+          "stream_ms": 110.80770111083984,
+          "wall_ms": 111.13737104460597
+        },
+        {
+          "stream_ms": 112.94693756103516,
+          "wall_ms": 113.26126893982291
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 118.49713897705078,
+          "wall_ms": 122.7991001214832
+        },
+        {
+          "stream_ms": 113.18573760986328,
+          "wall_ms": 117.02209990471601
+        },
+        {
+          "stream_ms": 113.89598083496094,
+          "wall_ms": 114.73170993849635
+        }
+      ],
+      "triton": [
+        {
+          "stream_ms": 121.44782257080078,
+          "wall_ms": 121.67057418264449
+        },
+        {
+          "stream_ms": 119.33580017089844,
+          "wall_ms": 119.56883501261473
+        },
+        {
+          "stream_ms": 121.20613861083984,
+          "wall_ms": 125.1224810257554
+        }
+      ]
+    },
+    "memory": {
+      "native": 84282880,
+      "padded": 84282880,
+      "triton": 84283392
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "triton": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "fsmn_exec_counts": {
+      "native": {
+        "triton": 0,
+        "batched_conv": 0,
+        "native": 70,
+        "fallback": 0
+      },
+      "padded": {
+        "triton": 0,
+        "batched_conv": 70,
+        "native": 0,
+        "fallback": 0
+      },
+      "triton": {
+        "triton": 70,
+        "batched_conv": 0,
+        "native": 0,
+        "fallback": 0
+      }
+    },
+    "native_exact": true,
+    "padded_exact": true,
+    "triton_exact": true
+  }
+]

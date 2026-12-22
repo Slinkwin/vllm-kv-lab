@@ -1,0 +1,19 @@
+{
+  "model": "models/native",
+  "manifest": "datasets/holdout_audio/holdout.json",
+  "out": "results/n05_ndcopy_64x64",
+  "modes": "native,padded,triton",
+  "continuous_modes": "auto",
+  "max_num_seqs": 16,
+  "kv_gib": 1,
+  "pairs": 3,
+  "skip_encoder": false,
+  "only_fixed": false,
+  "fixed_batch_size": 16,
+  "encoder_max_batches": 0,
+  "encoder_first": true,
+  "encoder_profile_dir": "results/n05_ndcopy_64x64_triton_trace",
+  "encoder_profile_modes": "triton",
+  "strict_token_match": false,
+  "require_npu": true
+}

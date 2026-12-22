@@ -1,0 +1,8 @@
+{
+  "criterion": "smallest median real B16 Encoder wall time among exact candidates",
+  "candidate_median_ms": {
+    "padded": 127.15732795186341,
+    "triton": 123.86886856984347
+  },
+  "selected": "triton"
+}

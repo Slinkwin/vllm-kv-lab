@@ -1,0 +1,20 @@
+{
+  "pilot": {
+    "count": 32,
+    "duration": 298.268875,
+    "manifest_sha256": "6b7faf6c6a8d14a0ca616a71215eb5c0775c1f590bac01190e97753a2122203e",
+    "languages": {
+      "en": 16,
+      "zh": 16
+    }
+  },
+  "holdout": {
+    "count": 352,
+    "duration": 2719.1233125,
+    "manifest_sha256": "76c5845d23164d9f8bd7f9f739a31dfb0bf48738644bd6bce1e2f9be6ad86223",
+    "languages": {
+      "en": 176,
+      "zh": 176
+    }
+  }
+}

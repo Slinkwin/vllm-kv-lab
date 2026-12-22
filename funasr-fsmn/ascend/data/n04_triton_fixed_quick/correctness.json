@@ -1,0 +1,486 @@
+[
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [],
+    "channels": 512,
+    "kernel": 11,
+    "left": 5,
+    "stride": [
+      1536,
+      1
+    ],
+    "bucket": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "padded": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_persistent": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_grid": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      0,
+      0
+    ],
+    "channels": 512,
+    "kernel": 11,
+    "left": 5,
+    "stride": [
+      1536,
+      1
+    ],
+    "bucket": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "padded": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_persistent": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_grid": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      1,
+      1
+    ],
+    "channels": 512,
+    "kernel": 11,
+    "left": 5,
+    "stride": [
+      1536,
+      1
+    ],
+    "bucket": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "padded": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_persistent": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_grid": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      0,
+      1,
+      0,
+      2,
+      0
+    ],
+    "channels": 512,
+    "kernel": 11,
+    "left": 5,
+    "stride": [
+      1536,
+      1
+    ],
+    "bucket": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "padded": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_persistent": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_grid": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      5,
+      10,
+      11,
+      12,
+      17
+    ],
+    "channels": 512,
+    "kernel": 11,
+    "left": 5,
+    "stride": [
+      512,
+      1
+    ],
+    "bucket": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "padded": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_persistent": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_grid": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      50,
+      150
+    ],
+    "channels": 512,
+    "kernel": 11,
+    "left": 5,
+    "stride": [
+      1536,
+      1
+    ],
+    "bucket": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "padded": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_persistent": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_grid": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      100,
+      100
+    ],
+    "channels": 512,
+    "kernel": 11,
+    "left": 5,
+    "stride": [
+      1536,
+      1
+    ],
+    "bucket": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "padded": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_persistent": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_grid": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      150,
+      50
+    ],
+    "channels": 512,
+    "kernel": 11,
+    "left": 5,
+    "stride": [
+      1536,
+      1
+    ],
+    "bucket": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "padded": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_persistent": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_grid": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      79,
+      80,
+      81,
+      255,
+      256,
+      257
+    ],
+    "channels": 512,
+    "kernel": 11,
+    "left": 5,
+    "stride": [
+      1536,
+      1
+    ],
+    "bucket": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "padded": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_persistent": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_grid": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      50,
+      52,
+      53,
+      55,
+      57,
+      58,
+      60,
+      62,
+      63,
+      65,
+      67,
+      68,
+      70,
+      72,
+      73,
+      483
+    ],
+    "channels": 512,
+    "kernel": 11,
+    "left": 5,
+    "stride": [
+      1536,
+      1
+    ],
+    "bucket": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "padded": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_persistent": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_grid": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    }
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "lengths": [
+      12,
+      15,
+      17
+    ],
+    "channels": 512,
+    "kernel": 11,
+    "left": 5,
+    "stride": [
+      1536,
+      1
+    ],
+    "bucket": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "padded": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_persistent": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    },
+    "triton_grid": {
+      "max_abs": 0.0,
+      "mean_abs": 0.0,
+      "rmse": 0.0,
+      "exact_fraction": 1.0,
+      "exact": true
+    }
+  }
+]

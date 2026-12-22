@@ -1,0 +1,9 @@
+{
+  "method": "independent",
+  "weight_format_before": 2,
+  "weight_format_after_native": 2,
+  "weight_format_after_conversion": 2,
+  "adapted_format": 2,
+  "same_pointer": true,
+  "native_exact_after_conversion": true
+}

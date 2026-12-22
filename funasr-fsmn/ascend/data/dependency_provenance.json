@@ -1,0 +1,30 @@
+[
+  {
+    "filename": "vllm-0.27.1.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/97/fa/a3cb3a7baf9f1f1027580b0542e42f655b0f577b8a8d39878c1c0a73e6a9/vllm-0.27.1.tar.gz",
+    "bytes": 39257426,
+    "sha256": "eec2d54d137ac1e59cb4c39226dfee1943eefc8f4788f5821d7300d6acbdb646",
+    "upstream_sha256": "eec2d54d137ac1e59cb4c39226dfee1943eefc8f4788f5821d7300d6acbdb646"
+  },
+  {
+    "filename": "torch_npu-2.10.0.post4-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "url": "https://files.pythonhosted.org/packages/64/8d/3d10b7852b4e7f1392d6b68457537d3e4cdd8be04dcdaae83c14344b571b/torch_npu-2.10.0.post4-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "bytes": 36263525,
+    "sha256": "5cee8b07d98b2188297916342fc587228bfca5703ffa8f48be1a69373414aa44",
+    "upstream_sha256": "5cee8b07d98b2188297916342fc587228bfca5703ffa8f48be1a69373414aa44"
+  },
+  {
+    "filename": "vllm_ascend-0.27.1rc1-cp312-cp312-manylinux_2_34_aarch64-910b.whl",
+    "url": "https://mirrors.huaweicloud.com/ascend/repos/pypi/variant/vllm-ascend/vllm_ascend-0.27.1rc1-cp312-cp312-manylinux_2_34_aarch64-910b.whl",
+    "bytes": 23276140,
+    "sha256": "46235c62cd1710652ef0233bc6ae2c24244b841899ec07bc2dfbec9fb12da7c4",
+    "upstream_sha256": null
+  },
+  {
+    "filename": "triton_ascend-3.2.2-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "url": "https://mirrors.huaweicloud.com/ascend/repos/pypi/triton-ascend/triton_ascend-3.2.2-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+    "bytes": 269942385,
+    "sha256": "259ef27091a11648b4813d5d590bb3118ba395418254b78a93f522bdf0468346",
+    "upstream_sha256": null
+  }
+]

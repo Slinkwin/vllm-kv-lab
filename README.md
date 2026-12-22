@@ -2,7 +2,7 @@
 
 在单张 RTX 4090 上，固定 3 GiB KV Cache，分别验证两项 vLLM V1 改动。第一项改变无引用块的回收顺序，第二项改变等待请求的准入顺序。两组实验单独运行，收益不能相加。
 
-另一个推理优化项目：[FunASR 变长 FSMN Triton 算子优化](funasr-fsmn/README.md)，包括真实双语音频正确性、设备侧消融和高压在线服务的配对实验。
+另一个推理优化项目：[FunASR-Nano 跨平台推理优化](funasr-fsmn/README.md)，包括 RTX 4090 的变长 FSMN Triton 优化与 [Ascend 910B4 适配及实测](funasr-fsmn/ascend/README.md)。两平台均通过 352 条真实双语音频离线 Token 对照，并发布独立性能与复现记录。
 
 **先复核数据**　克隆后在仓库根目录运行以下命令。只用 Python 3.12 标准库，既不联网也不启动推理服务。
 

@@ -1,0 +1,258 @@
+[
+  {
+    "batch": 16,
+    "offset": 0,
+    "lengths": [
+      167,
+      127,
+      313,
+      47,
+      68,
+      124,
+      63,
+      432,
+      165,
+      145,
+      207,
+      154,
+      211,
+      137,
+      157,
+      302
+    ],
+    "total_frames": 2819,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 411.9560546875,
+          "wall_ms": 412.87689097225666
+        },
+        {
+          "stream_ms": 409.11248779296875,
+          "wall_ms": 409.43905408494174
+        },
+        {
+          "stream_ms": 412.14373779296875,
+          "wall_ms": 412.35456289723516
+        }
+      ],
+      "bucket": [
+        {
+          "stream_ms": 208.4764862060547,
+          "wall_ms": 208.70453608222306
+        },
+        {
+          "stream_ms": 205.73582458496094,
+          "wall_ms": 205.96555899828672
+        },
+        {
+          "stream_ms": 207.7094268798828,
+          "wall_ms": 208.00561597570777
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 127.53601837158203,
+          "wall_ms": 127.74878391064703
+        },
+        {
+          "stream_ms": 128.69105529785156,
+          "wall_ms": 128.95754002965987
+        },
+        {
+          "stream_ms": 131.315185546875,
+          "wall_ms": 131.55232509598136
+        }
+      ]
+    },
+    "memory": {
+      "native": 127047168,
+      "bucket": 127135744,
+      "padded": 127156224
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "bucket": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "native_exact": true,
+    "bucket_exact": true,
+    "padded_exact": true
+  },
+  {
+    "batch": 2,
+    "offset": 0,
+    "lengths": [
+      167,
+      127
+    ],
+    "total_frames": 294,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 129.8000030517578,
+          "wall_ms": 130.07487496361136
+        },
+        {
+          "stream_ms": 145.68853759765625,
+          "wall_ms": 145.9511590655893
+        },
+        {
+          "stream_ms": 125.2630615234375,
+          "wall_ms": 125.6229649297893
+        }
+      ],
+      "bucket": [
+        {
+          "stream_ms": 126.3700180053711,
+          "wall_ms": 126.61838787607849
+        },
+        {
+          "stream_ms": 127.1934814453125,
+          "wall_ms": 127.39462894387543
+        },
+        {
+          "stream_ms": 122.74967956542969,
+          "wall_ms": 123.0833709705621
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 120.58450317382812,
+          "wall_ms": 120.79822993837297
+        },
+        {
+          "stream_ms": 127.6427230834961,
+          "wall_ms": 128.332891035825
+        },
+        {
+          "stream_ms": 118.7261962890625,
+          "wall_ms": 119.0143849235028
+        }
+      ]
+    },
+    "memory": {
+      "native": 85006336,
+      "bucket": 85006336,
+      "padded": 85015040
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "bucket": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 1.0
+      }
+    },
+    "native_exact": true,
+    "bucket_exact": true,
+    "padded_exact": true
+  },
+  {
+    "batch": 1,
+    "offset": 0,
+    "lengths": [
+      167
+    ],
+    "total_frames": 167,
+    "modes": {
+      "native": [
+        {
+          "stream_ms": 106.2477798461914,
+          "wall_ms": 106.71038995496929
+        },
+        {
+          "stream_ms": 107.12476348876953,
+          "wall_ms": 107.44648985564709
+        },
+        {
+          "stream_ms": 108.03977966308594,
+          "wall_ms": 108.32663089968264
+        }
+      ],
+      "bucket": [
+        {
+          "stream_ms": 113.28595733642578,
+          "wall_ms": 113.64953313022852
+        },
+        {
+          "stream_ms": 108.86033630371094,
+          "wall_ms": 109.20791397802532
+        },
+        {
+          "stream_ms": 111.19795989990234,
+          "wall_ms": 111.91965988837183
+        }
+      ],
+      "padded": [
+        {
+          "stream_ms": 109.03826141357422,
+          "wall_ms": 109.45892706513405
+        },
+        {
+          "stream_ms": 108.74906158447266,
+          "wall_ms": 109.00891991332173
+        },
+        {
+          "stream_ms": 106.10317993164062,
+          "wall_ms": 106.36168508790433
+        }
+      ]
+    },
+    "memory": {
+      "native": 82560000,
+      "bucket": 82560000,
+      "padded": 82560000
+    },
+    "diff_vs_native": {
+      "native": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "bucket": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      },
+      "padded": {
+        "exact": true,
+        "max_abs": 0.0,
+        "mean_abs": 0.0,
+        "cosine_sim": 0.9999999403953552
+      }
+    },
+    "native_exact": true,
+    "bucket_exact": true,
+    "padded_exact": true
+  }
+]

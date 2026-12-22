@@ -19,7 +19,7 @@
   "patches/audio_warning.diff": "3d0f7b813b7a6fb713fcb1f65981b068c7206fa82d22ddf9cd9cc8c23be60efb",
   "patches/fsmn_v2.diff": "07a3887192374ac2ac9575c0a46bfec762d803446f3a787e7987e13a9405c6ce",
   "prepare_inputs.py": "17898f58fc446e59285adfc699ada9618ffc0e0fcc1d1451312c8a6abd50be09",
-  "README.md": "addd0219f90c19765d9dc6b85617cc67de64df050cbfb5cc61e6015bc93484d5",
+  "README.md": "3dfd5673f058856c321da85a95e37b899d378c8beb025266b6ce70c13a4288dc",
   "REPRODUCE.md": "a14b8d64e8acfeeeba37152427a0945eb2f642eabe8067b7c38ca16e5292ea3e",
   "third_party/NOTICE.md": "ee60b52f73610c074a78bf0abd6366eedbee14c58294782eeb136092838ff59e",
   "third_party/vllm-LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
